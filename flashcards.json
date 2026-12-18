@@ -1,0 +1,2502 @@
+[
+ {
+  "domain": "verfahren_zustaendigkeit_mv",
+  "front": "Wer nimmt den Antrag auf Kenntnisprüfung in M-V an?",
+  "back": "Das Landesprüfungsamt für Heilberufe beim LAGuS. Es erlässt auch den Bescheid."
+ },
+ {
+  "domain": "verfahren_zustaendigkeit_mv",
+  "front": "Wofür ist die Ärztekammer M-V bei der Kenntnisprüfung zuständig?",
+  "back": "Für Termin, Einladung und Gebühren. Die Prüfung findet bei ihr statt."
+ },
+ {
+  "domain": "verfahren_zustaendigkeit_mv",
+  "front": "Welche Prüfung muss vor der Kenntnisprüfung bestanden sein?",
+  "back": "Die Fachsprachenprüfung bei der Ärztekammer."
+ },
+ {
+  "domain": "verfahren_zustaendigkeit_mv",
+  "front": "Dauer der Prüfung je Kandidat",
+  "back": "Mindestens 60, höchstens 90 Minuten."
+ },
+ {
+  "domain": "verfahren_zustaendigkeit_mv",
+  "front": "Zusammensetzung der Prüfungskommission",
+  "back": "Ein Vorsitzender und zwei Mitglieder, bestellt vom Landesprüfungsamt."
+ },
+ {
+  "domain": "verfahren_zustaendigkeit_mv",
+  "front": "Wie viele Kandidaten dürfen gleichzeitig geprüft werden?",
+  "back": "Bis zu vier."
+ },
+ {
+  "domain": "verfahren_zustaendigkeit_mv",
+  "front": "Gibt es Noten in der Kenntnisprüfung?",
+  "back": "Nein. Das Ergebnis lautet bestanden oder nicht bestanden aufgrund einer Gesamtbetrachtung."
+ },
+ {
+  "domain": "verfahren_zustaendigkeit_mv",
+  "front": "Wie oft ist die Kenntnisprüfung wiederholbar?",
+  "back": "Zweimal, also drei Versuche insgesamt, in der Regel im Land des Nichtbestehens."
+ },
+ {
+  "domain": "verfahren_zustaendigkeit_mv",
+  "front": "Kenntnisprüfung oder Eignungsprüfung bei Drittstaaten-Abschluss?",
+  "back": "Kenntnisprüfung nach § 37 ÄApprO. Die Eignungsprüfung (§ 36) betrifft EU-Abschlüsse mit wesentlichen Unterschieden."
+ },
+ {
+  "domain": "verfahren_zustaendigkeit_mv",
+  "front": "Was bedeutet bestanden bei der Kenntnisprüfung?",
+  "back": "Die Leistung genügt trotz ihrer Mängel noch den Anforderungen."
+ },
+ {
+  "domain": "verfahren_zustaendigkeit_mv",
+  "front": "Wer teilt das Ergebnis mit?",
+  "back": "Der Vorsitzende der Kommission, mündlich. Der Bescheid kommt vom Landesprüfungsamt."
+ },
+ {
+  "domain": "verfahren_zustaendigkeit_mv",
+  "front": "Zeit für Anamnese und Untersuchung",
+  "back": "Bis zu 20 Minuten unter Aufsicht, danach schriftlicher Bericht."
+ },
+ {
+  "domain": "verfahren_zustaendigkeit_mv",
+  "front": "Bestandteile des Berichts",
+  "back": "Anamnese, Diagnose, Prognose, Behandlungsplan und Epikrise."
+ },
+ {
+  "domain": "verfahren_zustaendigkeit_mv",
+  "front": "Kernfächer der Kenntnisprüfung",
+  "back": "Innere Medizin und Chirurgie."
+ },
+ {
+  "domain": "verfahren_zustaendigkeit_mv",
+  "front": "Ergänzende Prüfungsgegenstände nach § 37 Abs. 5",
+  "back": "Notfallmedizin, Klinische Pharmakologie, bildgebende Verfahren, Strahlenschutz und Rechtsfragen der Berufsausübung."
+ },
+ {
+  "domain": "verfahren_zustaendigkeit_mv",
+  "front": "Empfohlene Literatur der Ärztekammer M-V",
+  "back": "Herold Innere Medizin, Kompaktlehrbuch Chirurgie, aktuelle Reanimationsleitlinien."
+ },
+ {
+  "domain": "verfahren_zustaendigkeit_mv",
+  "front": "Rücktritt von der Prüfung",
+  "back": "Nur auf Antrag aus wichtigem Grund, etwa Krankheit."
+ },
+ {
+  "domain": "verfahren_zustaendigkeit_mv",
+  "front": "Antrag in mehreren Bundesländern?",
+  "back": "Nicht möglich. Es darf kein Antrag in einem anderen Bundesland gestellt sein."
+ },
+ {
+  "domain": "verfahren_zustaendigkeit_mv",
+  "front": "Örtlicher Bezug für den Antrag in M-V",
+  "back": "Beschäftigungsstelle oder Hauptwohnsitz in Mecklenburg-Vorpommern."
+ },
+ {
+  "domain": "verfahren_zustaendigkeit_mv",
+  "front": "Berufserlaubnis nach § 10 BÄO",
+  "back": "Befristete Erlaubnis zur ärztlichen Tätigkeit, ersetzt die Approbation nicht."
+ },
+ {
+  "domain": "verfahren_zustaendigkeit_mv",
+  "front": "Approbation",
+  "back": "Unbefristete staatliche Zulassung zum ärztlichen Beruf."
+ },
+ {
+  "domain": "verfahren_zustaendigkeit_mv",
+  "front": "Gleichwertigkeitsprüfung",
+  "back": "Aktenvergleich der ausländischen mit der deutschen Ausbildung, vor der Kenntnisprüfung."
+ },
+ {
+  "domain": "verfahren_zustaendigkeit_mv",
+  "front": "Ist die Kenntnisprüfung eine Multiple-Choice-Prüfung?",
+  "back": "Nein. Sie ist mündlich-praktisch mit Patientenvorstellung. Diese Bank ist nur ein Übungsformat."
+ },
+ {
+  "domain": "verfahren_zustaendigkeit_mv",
+  "front": "Sprache der Prüfung",
+  "back": "Deutsch."
+ },
+ {
+  "domain": "verfahren_zustaendigkeit_mv",
+  "front": "Wer weist den Patienten in der Prüfung zu?",
+  "back": "Die Prüfungsseite. Der Prüfling wählt den Patienten nicht selbst."
+ },
+ {
+  "domain": "berufsrecht_aufklaerung",
+  "front": "Was regelt § 630d BGB?",
+  "back": "Die Einwilligung: Vor einem Eingriff ist die Einwilligung des Patienten einzuholen; sie kann jederzeit formlos widerrufen werden."
+ },
+ {
+  "domain": "berufsrecht_aufklaerung",
+  "front": "Was regelt § 630e BGB?",
+  "back": "Die Aufklärungspflichten: mündlich, rechtzeitig, verständlich, durch den Behandelnden oder eine entsprechend ausgebildete Person."
+ },
+ {
+  "domain": "berufsrecht_aufklaerung",
+  "front": "Was regelt § 630f BGB?",
+  "back": "Die Dokumentation der Behandlung in der Patientenakte, zeitnah, mit nachvollziehbaren Änderungen und zehn Jahren Aufbewahrung."
+ },
+ {
+  "domain": "berufsrecht_aufklaerung",
+  "front": "Was regelt § 630g BGB?",
+  "back": "Das Recht des Patienten auf unverzügliche Einsicht in die Patientenakte und auf Abschriften; die erste Kopie ist nach DSGVO kostenfrei."
+ },
+ {
+  "domain": "berufsrecht_aufklaerung",
+  "front": "Was besagt § 630h Abs. 3 BGB?",
+  "back": "Eine nicht dokumentierte wesentliche Maßnahme gilt als nicht durchgeführt; der Behandelnde muss das Gegenteil beweisen."
+ },
+ {
+  "domain": "berufsrecht_aufklaerung",
+  "front": "Welche Art Vertrag ist der Behandlungsvertrag nach § 630a BGB?",
+  "back": "Ein Dienstvertrag besonderer Art: geschuldet ist die fachgerechte Behandlung, nicht ein Heilungserfolg."
+ },
+ {
+  "domain": "berufsrecht_aufklaerung",
+  "front": "Was ist die mutmaßliche Einwilligung?",
+  "back": "Sie ersetzt die Einwilligung bei unaufschiebbaren Maßnahmen, wenn der Patient nicht entscheiden kann und die Maßnahme seinem mutmaßlichen Willen entspricht."
+ },
+ {
+  "domain": "berufsrecht_aufklaerung",
+  "front": "Wann ist eine Aufklärung entbehrlich?",
+  "back": "Bei unaufschiebbaren Maßnahmen, bei ausdrücklichem Verzicht des Patienten oder wenn die Aufklärung im Einzelfall nicht möglich ist."
+ },
+ {
+  "domain": "berufsrecht_aufklaerung",
+  "front": "Was ist die therapeutische Aufklärung?",
+  "back": "Hinweise zu Verhalten, Kontrollen und Warnzeichen zur Sicherung des Behandlungserfolgs (Sicherungsaufklärung)."
+ },
+ {
+  "domain": "berufsrecht_aufklaerung",
+  "front": "Was ist Einwilligungsfähigkeit?",
+  "back": "Die Fähigkeit, Art, Bedeutung und Tragweite einer konkreten Maßnahme zu erfassen und danach zu entscheiden; sie ist nicht dasselbe wie Geschäftsfähigkeit."
+ },
+ {
+  "domain": "berufsrecht_aufklaerung",
+  "front": "Welche Norm schützt die ärztliche Schweigepflicht strafrechtlich?",
+  "back": "§ 203 StGB, Verletzung von Privatgeheimnissen."
+ },
+ {
+  "domain": "berufsrecht_aufklaerung",
+  "front": "Gilt die Schweigepflicht nach dem Tod des Patienten?",
+  "back": "Ja, sie besteht über den Tod hinaus; Auskunft ist nur bei Entbindung oder mutmaßlichem Willen möglich."
+ },
+ {
+  "domain": "berufsrecht_aufklaerung",
+  "front": "Wann darf die Schweigepflicht ohne Entbindung durchbrochen werden?",
+  "back": "Bei einem rechtfertigenden Notstand nach § 34 StGB, wenn ein höherrangiges Rechtsgut gefährdet ist und kein milderes Mittel besteht."
+ },
+ {
+  "domain": "berufsrecht_aufklaerung",
+  "front": "Was ist das Zeugnisverweigerungsrecht der Ärzte?",
+  "back": "Nach § 53 StPO dürfen Ärzte im Strafverfahren die Aussage über anvertraute Geheimnisse verweigern, sofern keine Entbindung vorliegt."
+ },
+ {
+  "domain": "berufsrecht_aufklaerung",
+  "front": "Wie lange gilt das Notvertretungsrecht der Ehegatten?",
+  "back": "Bis zu sechs Monate, bei akuter Einwilligungsunfähigkeit in Angelegenheiten der Gesundheitssorge."
+ },
+ {
+  "domain": "berufsrecht_aufklaerung",
+  "front": "Wer entscheidet, wenn Bevollmächtigter und Arzt über den Patientenwillen uneins sind?",
+  "back": "Das Betreuungsgericht, wenn die Entscheidung mit schwerer Gefahr verbunden ist."
+ },
+ {
+  "domain": "berufsrecht_aufklaerung",
+  "front": "Wann bindet eine Patientenverfügung?",
+  "back": "Wenn ihre Festlegungen auf die aktuelle Lebens- und Behandlungssituation zutreffen; sonst ist der aktuelle Wille zu ermitteln."
+ },
+ {
+  "domain": "berufsrecht_aufklaerung",
+  "front": "Wie wird bei unklarem Patientenwillen im Notfall verfahren?",
+  "back": "Die lebenserhaltende Behandlung wird begonnen und später überprüft, was der Patient wollte."
+ },
+ {
+  "domain": "berufsrecht_aufklaerung",
+  "front": "Wer darf freiheitsentziehende Maßnahmen bei Einwilligungsunfähigen anordnen?",
+  "back": "Das Gericht; bei Gefahr im Verzug darf zunächst gehandelt werden, die Genehmigung ist unverzüglich nachzuholen."
+ },
+ {
+  "domain": "berufsrecht_aufklaerung",
+  "front": "Was gilt für Minderjährige bei der Einwilligung?",
+  "back": "Es zählt die Einsichts- und Urteilsfähigkeit; bei schweren Eingriffen sind beide Sorgeberechtigten einzubeziehen."
+ },
+ {
+  "domain": "berufsrecht_aufklaerung",
+  "front": "Wie wirkt ein Elternentscheid, der das Kindeswohl gefährdet?",
+  "back": "Das Elternrecht endet dort; bei Lebensgefahr wird behandelt und das Familiengericht informiert."
+ },
+ {
+  "domain": "berufsrecht_aufklaerung",
+  "front": "Was sieht § 630c Abs. 2 BGB bei Behandlungsfehlern vor?",
+  "back": "Auf Nachfrage oder zur Abwendung von Gefahren sind erkennbare Umstände zu offenbaren; die Information darf nicht ohne Zustimmung im Strafverfahren verwendet werden."
+ },
+ {
+  "domain": "berufsrecht_aufklaerung",
+  "front": "Was verlangt § 630c Abs. 3 BGB zu Kosten?",
+  "back": "Ist eine Kostenübernahme nicht gesichert, muss der Patient vor der Leistung in Textform über die voraussichtlichen Kosten informiert werden."
+ },
+ {
+  "domain": "berufsrecht_aufklaerung",
+  "front": "Was ist Übernahmeverschulden?",
+  "back": "Haftung desjenigen, der eine Maßnahme übernimmt, der er fachlich nicht gewachsen ist."
+ },
+ {
+  "domain": "berufsrecht_aufklaerung",
+  "front": "Welche Aufgaben darf der Arzt nicht delegieren?",
+  "back": "Diagnosestellung, Indikationsstellung und Aufklärung; Injektionen können an qualifizierte Pflegekräfte delegiert werden."
+ },
+ {
+  "domain": "berufsrecht_aufklaerung",
+  "front": "Welche Folge hat das Ausstellen unrichtiger Gesundheitszeugnisse?",
+  "back": "Strafbarkeit und mögliche berufsrechtliche Folgen."
+ },
+ {
+  "domain": "berufsrecht_aufklaerung",
+  "front": "Was ist das Recht auf Nichtwissen?",
+  "back": "Der Patient darf auf Mitteilung von Befunden, zum Beispiel genetischer Ergebnisse, verzichten; dies wird dokumentiert."
+ },
+ {
+  "domain": "berufsrecht_aufklaerung",
+  "front": "Was gehört zur Aufklärung über Behandlungsalternativen?",
+  "back": "Wenn mehrere gleichermaßen indizierte Methoden mit unterschiedlichen Risiken bestehen, muss auf sie hingewiesen werden."
+ },
+ {
+  "domain": "berufsrecht_aufklaerung",
+  "front": "Wie muss bei Off-Label-Use aufgeklärt werden?",
+  "back": "Über die fehlende Zulassung, die Datenlage, Risiken, Alternativen und die unklare Kostenübernahme."
+ },
+ {
+  "domain": "berufsrecht_aufklaerung",
+  "front": "Wer darf Einsicht in die Akte eines Verstorbenen verlangen?",
+  "back": "Erben bei vermögensrechtlichen und nächste Angehörige bei immateriellen Interessen, soweit kein entgegenstehender Wille besteht."
+ },
+ {
+  "domain": "recht_leichenschau_meldung_mv",
+  "front": "Welche Befunde gelten als sichere Todeszeichen?",
+  "back": "Totenflecken, Totenstarre, Fäulnis und mit dem Leben nicht vereinbare Verletzungen."
+ },
+ {
+  "domain": "recht_leichenschau_meldung_mv",
+  "front": "Ab wann entstehen Totenflecken, und wann sind sie fixiert?",
+  "back": "Beginn nach etwa 20 bis 60 Minuten; weitgehend fixiert nach rund 12 Stunden. Bis dahin sind sie verlagerbar."
+ },
+ {
+  "domain": "recht_leichenschau_meldung_mv",
+  "front": "Wie verläuft die Totenstarre zeitlich?",
+  "back": "Beginn nach 2 bis 4 Stunden an Kiefer und Nacken, volle Ausprägung nach 6 bis 12 Stunden, Lösung nach 2 bis 3 Tagen."
+ },
+ {
+  "domain": "recht_leichenschau_meldung_mv",
+  "front": "Welche drei Todesarten unterscheidet die Todesbescheinigung?",
+  "back": "Natürlich, nichtnatürlich und ungeklärt. Bei den beiden letzten wird die Polizei verständigt."
+ },
+ {
+  "domain": "recht_leichenschau_meldung_mv",
+  "front": "Wann ist ein Tod nichtnatürlich?",
+  "back": "Wenn ein äußeres Ereignis in der Kausalkette steht: Unfall, Suizid, Tötung, Vergiftung oder Behandlungsfehler, auch bei Tod nach Wochen."
+ },
+ {
+  "domain": "recht_leichenschau_meldung_mv",
+  "front": "Wie wird die Todesursache in der Bescheinigung angegeben?",
+  "back": "Als Kausalkette: unmittelbare Ursache, vermittelnde Ursache, auslösendes Grundleiden. Ein Herzstillstand allein ist keine Todesursache."
+ },
+ {
+  "domain": "recht_leichenschau_meldung_mv",
+  "front": "Wie wird die Leichenschau durchgeführt?",
+  "back": "Unverzüglich und am vollständig entkleideten Körper, einschließlich Rücken, Kopfhaut und Körperöffnungen."
+ },
+ {
+  "domain": "recht_leichenschau_meldung_mv",
+  "front": "Wer darf die Todesbescheinigung ausstellen?",
+  "back": "Ein Arzt. Notfallsanitäter, Pflegekräfte und Polizei dürfen den Tod nicht rechtsverbindlich bescheinigen."
+ },
+ {
+  "domain": "recht_leichenschau_meldung_mv",
+  "front": "Was enthält der vertrauliche Teil der Todesbescheinigung?",
+  "back": "Die medizinischen Angaben zu Todesart und Todesursache. Er geht verschlossen an die Behörde und wird Angehörigen und Bestatter nicht gezeigt."
+ },
+ {
+  "domain": "recht_leichenschau_meldung_mv",
+  "front": "Bis wann ist ein Sterbefall beim Standesamt anzuzeigen?",
+  "back": "Spätestens am dritten auf den Tod folgenden Werktag, meist durch Bestatter oder Angehörige."
+ },
+ {
+  "domain": "recht_leichenschau_meldung_mv",
+  "front": "Was gilt bei der namentlichen Meldung nach dem Infektionsschutzgesetz als Frist?",
+  "back": "Unverzüglich, spätestens innerhalb von 24 Stunden nach Kenntnis, an das Gesundheitsamt des Aufenthaltsortes."
+ },
+ {
+  "domain": "recht_leichenschau_meldung_mv",
+  "front": "Wer meldet eine HIV-Diagnose?",
+  "back": "Das Labor, nichtnamentlich an das Robert Koch-Institut. Eine namentliche Arztmeldung gibt es nicht."
+ },
+ {
+  "domain": "recht_leichenschau_meldung_mv",
+  "front": "Wie ist Tuberkulose meldepflichtig?",
+  "back": "Erkrankung und Tod sind namentlich meldepflichtig, auch ohne bakteriologischen Nachweis, wenn eine Behandlung nötig ist."
+ },
+ {
+  "domain": "recht_leichenschau_meldung_mv",
+  "front": "Was ist bei Masernverdacht zu tun?",
+  "back": "Namentliche Meldung von Verdacht, Erkrankung oder Tod an das Gesundheitsamt binnen 24 Stunden, ohne den Labornachweis abzuwarten."
+ },
+ {
+  "domain": "recht_leichenschau_meldung_mv",
+  "front": "Wann ist ein Impfschaden meldepflichtig?",
+  "back": "Bei Verdacht auf eine über das übliche Ausmaß einer Impfreaktion hinausgehende gesundheitliche Schädigung, namentlich an das Gesundheitsamt."
+ },
+ {
+  "domain": "recht_leichenschau_meldung_mv",
+  "front": "Welche Meldung gilt bei gehäuften nosokomialen Infektionen?",
+  "back": "Nichtnamentliche, unverzügliche Meldung an das Gesundheitsamt, wenn ein epidemischer Zusammenhang wahrscheinlich ist."
+ },
+ {
+  "domain": "recht_leichenschau_meldung_mv",
+  "front": "Was regelt § 42 Infektionsschutzgesetz?",
+  "back": "Tätigkeits- und Beschäftigungsverbote im Lebensmittelbereich bei bestimmten Erkrankungen oder Erregerausscheidung, etwa Salmonellen."
+ },
+ {
+  "domain": "recht_leichenschau_meldung_mv",
+  "front": "Wer erteilt die Belehrung nach § 43 Infektionsschutzgesetz?",
+  "back": "Das Gesundheitsamt oder ein von ihm beauftragter Arzt, vor der erstmaligen Tätigkeit im Lebensmittelbereich."
+ },
+ {
+  "domain": "recht_leichenschau_meldung_mv",
+  "front": "Was verlangt das Masernschutzgesetz?",
+  "back": "Nachweis von Impfschutz oder Immunität für nach 1970 Geborene in Gemeinschafts- und medizinischen Einrichtungen."
+ },
+ {
+  "domain": "recht_leichenschau_meldung_mv",
+  "front": "Wann muss der Arbeitgeber einen Arbeitsunfall anzeigen?",
+  "back": "Bei Tod oder Arbeitsunfähigkeit von mehr als drei Kalendertagen, binnen drei Tagen nach Kenntnis."
+ },
+ {
+  "domain": "recht_leichenschau_meldung_mv",
+  "front": "Wohin gehört ein Patient nach einem Arbeitsunfall mit Arbeitsunfähigkeit über den Unfalltag?",
+  "back": "Zum Durchgangsarzt. Die Kosten trägt die gesetzliche Unfallversicherung, nicht die Krankenkasse."
+ },
+ {
+  "domain": "recht_leichenschau_meldung_mv",
+  "front": "Welche Voraussetzung hat eine Unterbringung nach dem PsychKG?",
+  "back": "Erhebliche Selbst- oder Fremdgefährdung infolge einer psychischen Erkrankung, die nicht anders abwendbar ist, mit richterlicher Entscheidung."
+ },
+ {
+  "domain": "recht_leichenschau_meldung_mv",
+  "front": "Wann ist eine Fixierung genehmigungspflichtig?",
+  "back": "Eine nicht nur kurzzeitige Fixierung, also länger als etwa 30 Minuten, ist Freiheitsentziehung und braucht eine richterliche Genehmigung."
+ },
+ {
+  "domain": "recht_leichenschau_meldung_mv",
+  "front": "Was erlaubt das Kinderschutzgesetz bei Verdacht auf Kindeswohlgefährdung?",
+  "back": "Beratung durch eine insoweit erfahrene Fachkraft und nach Gespräch mit den Eltern die Information des Jugendamts, bei akuter Gefahr sofort."
+ },
+ {
+  "domain": "recht_leichenschau_meldung_mv",
+  "front": "Wann darf ein Notfallsanitäter heilkundlich tätig werden?",
+  "back": "In Notfällen bis zum Eintreffen des Arztes, wenn er die Maßnahme in der Ausbildung gelernt hat und sie Lebensgefahr abwendet."
+ },
+ {
+  "domain": "patientenvorstellung_bericht",
+  "front": "Aus welchen Teilen besteht der Bericht der Kenntnisprüfung?",
+  "back": "Anamnese, Diagnose, Prognose, Behandlungsplan und Epikrise."
+ },
+ {
+  "domain": "patientenvorstellung_bericht",
+  "front": "Was gehört in die Eigenanamnese?",
+  "back": "Frühere Erkrankungen, Operationen, Klinikaufenthalte und chronische Leiden des Patienten."
+ },
+ {
+  "domain": "patientenvorstellung_bericht",
+  "front": "Was erfasst die Systemanamnese?",
+  "back": "Beschwerden aller Organsysteme, etwa Gewichtsverlust, Nachtschweiß, Husten, Stuhlgang."
+ },
+ {
+  "domain": "patientenvorstellung_bericht",
+  "front": "Nennen Sie die Schritte des SPIKES-Protokolls.",
+  "back": "Setting, Perception, Invitation, Knowledge, Emotions, Strategy und Summary (Strategie und Zusammenfassung)."
+ },
+ {
+  "domain": "patientenvorstellung_bericht",
+  "front": "Was bedeutet Teach-back?",
+  "back": "Der Patient gibt das Besprochene in eigenen Worten wieder, so erkennt der Arzt Verständnislücken."
+ },
+ {
+  "domain": "patientenvorstellung_bericht",
+  "front": "Wer darf bei sensiblen Gesprächen nicht als Übersetzer dienen?",
+  "back": "Minderjährige und Angehörige; es sollen qualifizierte Dolmetscher eingesetzt werden."
+ },
+ {
+  "domain": "patientenvorstellung_bericht",
+  "front": "Was ist eine Epikrise?",
+  "back": "Zusammenfassende ärztliche Beurteilung von Verlauf, Diagnostik, Therapie und Ergebnis mit Empfehlungen."
+ },
+ {
+  "domain": "patientenvorstellung_bericht",
+  "front": "Welche Elemente hat ein guter Einleitungssatz einer Fallvorstellung?",
+  "back": "Alter, Geschlecht, Leitsymptom, Dauer und wichtigste Vorgeschichte."
+ },
+ {
+  "domain": "patientenvorstellung_bericht",
+  "front": "Reihenfolge der Abdomenuntersuchung?",
+  "back": "Inspektion, Auskultation, Perkussion, zuletzt Palpation."
+ },
+ {
+  "domain": "patientenvorstellung_bericht",
+  "front": "Was bedeutet S 0-10-100 bei der Neutral-Null-Methode?",
+  "back": "Streckdefizit von 10 Grad und Beugung bis 100 Grad in der Sagittalebene."
+ },
+ {
+  "domain": "patientenvorstellung_bericht",
+  "front": "Welche Elemente enthält eine Schmerzanamnese?",
+  "back": "Beginn, Lokalisation, Ausstrahlung, Charakter, Stärke, Verlauf und Begleitsymptome."
+ },
+ {
+  "domain": "patientenvorstellung_bericht",
+  "front": "Was gehört in die Sozialanamnese?",
+  "back": "Wohnsituation, Beruf, Unterstützung, Selbstständigkeit und Lebensumstände."
+ },
+ {
+  "domain": "patientenvorstellung_bericht",
+  "front": "Wie wird nach Suizidalität gefragt?",
+  "back": "Direkt und ruhig: nach Gedanken, Plänen, Mitteln und Absprachefähigkeit."
+ },
+ {
+  "domain": "patientenvorstellung_bericht",
+  "front": "Wozu dient der CAGE-Fragebogen?",
+  "back": "Kurzes Screening auf problematischen Alkoholkonsum mit vier Fragen."
+ },
+ {
+  "domain": "patientenvorstellung_bericht",
+  "front": "Was ist Fremdanamnese?",
+  "back": "Informationen von Angehörigen, Begleitpersonen oder Dokumenten, wenn der Patient nicht auskunftsfähig ist."
+ },
+ {
+  "domain": "patientenvorstellung_bericht",
+  "front": "Wie geht man mit einer Wissenslücke in der Prüfung um?",
+  "back": "Ehrlich einräumen und das Vorgehen nennen, etwa Leitlinie nachlesen oder Rücksprache halten."
+ },
+ {
+  "domain": "patientenvorstellung_bericht",
+  "front": "Was muss bei Medikationsänderungen im Arztbrief stehen?",
+  "back": "Grund der Änderung, neue Medikation und Empfehlung zur Kontrolle."
+ },
+ {
+  "domain": "patientenvorstellung_bericht",
+  "front": "Wie sieht eine vollständige Medikationsangabe aus?",
+  "back": "Wirkstoff, Dosis mit Einheit, Einnahmezeitpunkt und Indikation."
+ },
+ {
+  "domain": "patientenvorstellung_bericht",
+  "front": "Welche Frage eröffnet die Anamnese am besten?",
+  "back": "Eine offene Frage, etwa: Was führt Sie heute zu mir?"
+ },
+ {
+  "domain": "patientenvorstellung_bericht",
+  "front": "Wie reagiert man auf weinende Patienten?",
+  "back": "Pause lassen, Gefühl benennen, Unterstützung anbieten, dann weiterfragen."
+ },
+ {
+  "domain": "patientenvorstellung_bericht",
+  "front": "Wie wird ein Hautbefund beschrieben?",
+  "back": "Lokalisation, Größe, Farbe, Oberfläche, Begrenzung, Verteilung, ohne Diagnose."
+ },
+ {
+  "domain": "patientenvorstellung_bericht",
+  "front": "Was tun bei akuter Verschlechterung während der Anamnese?",
+  "back": "Anamnese unterbrechen, Notfallmaßnahmen einleiten, Hilfe holen, später ergänzen."
+ },
+ {
+  "domain": "patientenvorstellung_bericht",
+  "front": "Was gehört in die Prognose?",
+  "back": "Erwarteter Verlauf mit und ohne Behandlung, Risiken und Aussicht auf Besserung."
+ },
+ {
+  "domain": "patientenvorstellung_bericht",
+  "front": "Wie sollen Angehörige informiert werden?",
+  "back": "Nur mit Einwilligung des Patienten, wegen der ärztlichen Schweigepflicht."
+ },
+ {
+  "domain": "patientenvorstellung_bericht",
+  "front": "Wie werden Wissenslücken in der Anamnese dokumentiert?",
+  "back": "Als nicht sicher erhoben vermerkt, mit Plan zur Klärung, nie als negativ ergänzt."
+ },
+ {
+  "domain": "strahlenschutz_bildgebung",
+  "front": "Rechtfertigende Indikation",
+  "back": "Ärztliche Entscheidung mit Fachkunde im Strahlenschutz, dass der Nutzen einer Anwendung das Risiko überwiegt."
+ },
+ {
+  "domain": "strahlenschutz_bildgebung",
+  "front": "Fachkunde im Strahlenschutz",
+  "back": "Qualifikation, die der Arzt für die Anwendung ionisierender Strahlung und die rechtfertigende Indikation benötigt."
+ },
+ {
+  "domain": "strahlenschutz_bildgebung",
+  "front": "Einheit der Energiedosis",
+  "back": "Gray (Gy), Joule pro Kilogramm."
+ },
+ {
+  "domain": "strahlenschutz_bildgebung",
+  "front": "Einheit der effektiven Dosis",
+  "back": "Sievert (Sv), meist mSv."
+ },
+ {
+  "domain": "strahlenschutz_bildgebung",
+  "front": "Einheit der Aktivität",
+  "back": "Becquerel (Bq), Zerfälle pro Sekunde."
+ },
+ {
+  "domain": "strahlenschutz_bildgebung",
+  "front": "Optimierungsprinzip (ALARA)",
+  "back": "Die Dosis so niedrig halten, wie es die Fragestellung zulässt."
+ },
+ {
+  "domain": "strahlenschutz_bildgebung",
+  "front": "Abstandsquadratgesetz",
+  "back": "Die Dosisleistung nimmt mit dem Quadrat des Abstands ab, doppelter Abstand ergibt ein Viertel."
+ },
+ {
+  "domain": "strahlenschutz_bildgebung",
+  "front": "Drei Säulen des Personalschutzes",
+  "back": "Abstand, kurze Aufenthaltszeit und Abschirmung."
+ },
+ {
+  "domain": "strahlenschutz_bildgebung",
+  "front": "Grenzwert beruflich exponierter Personen",
+  "back": "20 mSv effektive Dosis pro Kalenderjahr."
+ },
+ {
+  "domain": "strahlenschutz_bildgebung",
+  "front": "Grenzwert für das ungeborene Kind",
+  "back": "1 mSv ab Mitteilung der Schwangerschaft bis zu deren Ende."
+ },
+ {
+  "domain": "strahlenschutz_bildgebung",
+  "front": "Kontrollbereich",
+  "back": "Bereich mit möglicher effektiver Dosis über 6 mSv im Kalenderjahr."
+ },
+ {
+  "domain": "strahlenschutz_bildgebung",
+  "front": "Überwachungsbereich",
+  "back": "Bereich mit möglicher effektiver Dosis über 1 mSv im Kalenderjahr."
+ },
+ {
+  "domain": "strahlenschutz_bildgebung",
+  "front": "Welche Verfahren sind strahlenfrei?",
+  "back": "Sonographie und MRT."
+ },
+ {
+  "domain": "strahlenschutz_bildgebung",
+  "front": "Bildgebung bei Nierenkolik",
+  "back": "Zuerst Sonographie, bei Unklarheit Low-Dose-CT ohne Kontrastmittel."
+ },
+ {
+  "domain": "strahlenschutz_bildgebung",
+  "front": "Bildgebung in der Schwangerschaft",
+  "back": "Zuerst Sonographie, bei Bedarf MRT. Ionisierende Strahlung nur bei klarer Indikation."
+ },
+ {
+  "domain": "strahlenschutz_bildgebung",
+  "front": "Bildgebung bei Hodentorsion",
+  "back": "Farbduplexsonographie, die operative Freilegung darf dadurch nicht verzögert werden."
+ },
+ {
+  "domain": "strahlenschutz_bildgebung",
+  "front": "Bildgebung bei Kawasaki-Syndrom",
+  "back": "Echokardiographie zur Beurteilung der Koronararterien."
+ },
+ {
+  "domain": "strahlenschutz_bildgebung",
+  "front": "Bildgebung bei Pylorusstenose",
+  "back": "Sonographie mit Messung der verdickten Pylorusmuskulatur."
+ },
+ {
+  "domain": "strahlenschutz_bildgebung",
+  "front": "Zeichen der Invagination in der Sonographie",
+  "back": "Kokardenphänomen."
+ },
+ {
+  "domain": "strahlenschutz_bildgebung",
+  "front": "Bildgebung bei Verdacht auf Riesenzellarteriitis",
+  "back": "Duplexsonographie der Temporalarterien (Halo-Zeichen). Glukokortikoid wird nicht aufgeschoben."
+ },
+ {
+  "domain": "strahlenschutz_bildgebung",
+  "front": "Kontraindikationen der MRT",
+  "back": "Nicht taugliche Schrittmacher, Cochleaimplantate und Metallsplitter im Auge."
+ },
+ {
+  "domain": "strahlenschutz_bildgebung",
+  "front": "Risiko jodhaltiger Kontrastmittel",
+  "back": "Kontrastmittelnephropathie, Anaphylaxie und Thyreotoxikose bei Hyperthyreose."
+ },
+ {
+  "domain": "strahlenschutz_bildgebung",
+  "front": "Risiko von Gadolinium bei schwerer Niereninsuffizienz",
+  "back": "Nephrogene systemische Fibrose bei bestimmten Substanzen."
+ },
+ {
+  "domain": "strahlenschutz_bildgebung",
+  "front": "Metformin und Kontrastmittel",
+  "back": "Bei deutlich eingeschränkter eGFR pausieren und die Indikation sorgfältig prüfen."
+ },
+ {
+  "domain": "strahlenschutz_bildgebung",
+  "front": "Mammographie-Screening",
+  "back": "Frauen von 50 bis 75 Jahren, alle zwei Jahre."
+ },
+ {
+  "domain": "rheumatologie",
+  "front": "Welche Antikörper sind für den systemischen Lupus erythematodes besonders spezifisch?",
+  "back": "Anti-dsDNA und Anti-Sm. ANA sind sehr sensitiv, aber unspezifisch."
+ },
+ {
+  "domain": "rheumatologie",
+  "front": "Wie wird Methotrexat bei rheumatoider Arthritis dosiert?",
+  "back": "Einmal pro Woche, nicht täglich. Folsäure folgt an einem anderen Tag."
+ },
+ {
+  "domain": "rheumatologie",
+  "front": "Antidot bei Methotrexat-Überdosierung?",
+  "back": "Calciumfolinat (Folinsäure), möglichst früh. Bei Nierenversagen und toxischen Spiegeln kann Glucarpidase erwogen werden."
+ },
+ {
+  "domain": "rheumatologie",
+  "front": "Was zeigen Anti-CCP-Antikörper bei rheumatoider Arthritis?",
+  "back": "Hohe Spezifität (etwa 95 Prozent) und ein Hinweis auf erosive, ungünstigere Verläufe."
+ },
+ {
+  "domain": "rheumatologie",
+  "front": "Ab wie vielen Punkten gilt die rheumatoide Arthritis nach ACR/EULAR 2010 als klassifiziert?",
+  "back": "Ab 6 von 10 Punkten."
+ },
+ {
+  "domain": "rheumatologie",
+  "front": "DAS28-Grenze für die Remission?",
+  "back": "Unter 2,6. Niedrige Aktivität liegt unter 3,2, hohe über 5,1."
+ },
+ {
+  "domain": "rheumatologie",
+  "front": "Welche Voruntersuchungen vor einem TNF-Inhibitor sind nötig?",
+  "back": "IGRA zum Ausschluss einer latenten Tuberkulose, Hepatitis-B- und Hepatitis-C-Serologie, Impfstatus."
+ },
+ {
+  "domain": "rheumatologie",
+  "front": "Wie sieht ein Gichtkristall im polarisierten Licht aus?",
+  "back": "Nadelförmig und stark negativ doppelbrechend. Pseudogicht: rhomboid und schwach positiv doppelbrechend."
+ },
+ {
+  "domain": "rheumatologie",
+  "front": "Zielwert der Serumharnsäure unter Urattherapie?",
+  "back": "Unter 6 mg/dl (etwa 360 µmol/l), bei Tophi eher unter 5 mg/dl."
+ },
+ {
+  "domain": "rheumatologie",
+  "front": "Warum Colchicin zu Beginn der Allopurinol-Therapie?",
+  "back": "Zur Anfallsprophylaxe, weil sich beim Harnsäureabfall Kristalle mobilisieren und Anfälle auslösen."
+ },
+ {
+  "domain": "rheumatologie",
+  "front": "Frühes Zeichen einer Colchicin-Überdosierung?",
+  "back": "Durchfall und Übelkeit. Später drohen Knochenmarkschäden und Multiorganversagen."
+ },
+ {
+  "domain": "rheumatologie",
+  "front": "Sofortmaßnahme bei Verdacht auf Riesenzellarteriitis mit Visusminderung?",
+  "back": "Hochdosiert Glukokortikoid ohne Verzögerung, Temporalisbiopsie danach."
+ },
+ {
+  "domain": "rheumatologie",
+  "front": "Welches Biologikum ist bei Riesenzellarteriitis zugelassen?",
+  "back": "Tocilizumab, ein Interleukin-6-Rezeptor-Antikörper."
+ },
+ {
+  "domain": "rheumatologie",
+  "front": "Therapie der Polymyalgia rheumatica?",
+  "back": "Prednisolon in niedriger Dosis (etwa 12,5 bis 25 mg täglich) mit raschem Ansprechen."
+ },
+ {
+  "domain": "rheumatologie",
+  "front": "Leitbefund der Granulomatose mit Polyangiitis?",
+  "back": "c-ANCA mit Anti-PR3, dazu HNO-, Lungen- und Nierenbeteiligung."
+ },
+ {
+  "domain": "rheumatologie",
+  "front": "Trias der EGPA?",
+  "back": "Spätes Asthma, Eosinophilie und Vaskulitis, häufig mit Neuropathie. ANCA bei etwa 40 Prozent."
+ },
+ {
+  "domain": "rheumatologie",
+  "front": "Großgefäßvaskulitis bei jungen Frauen mit Pulsdifferenz?",
+  "back": "Takayasu-Arteriitis. Die Riesenzellarteriitis beginnt nach dem 50. Lebensjahr."
+ },
+ {
+  "domain": "rheumatologie",
+  "front": "Welche Antikörper deuten auf eine Mischkollagenose hin?",
+  "back": "Hochtitrige Anti-U1-RNP-Antikörper."
+ },
+ {
+  "domain": "rheumatologie",
+  "front": "Antikörper bei medikamenteninduziertem Lupus?",
+  "back": "Anti-Histon-Antikörper, typische Auslöser sind Hydralazin, Procainamid und Isoniazid."
+ },
+ {
+  "domain": "rheumatologie",
+  "front": "Maximale Hydroxychloroquin-Dosis?",
+  "back": "Höchstens 5 mg pro kg Körpergewicht täglich, mit regelmäßigen Augenkontrollen."
+ },
+ {
+  "domain": "rheumatologie",
+  "front": "Welche Antikoagulation bei dreifach positivem Antiphospholipid-Syndrom?",
+  "back": "Vitamin-K-Antagonist (INR 2 bis 3), DOAK sind unterlegen."
+ },
+ {
+  "domain": "rheumatologie",
+  "front": "Risiko bei Anti-Ro-Antikörpern der Mutter?",
+  "back": "Kongenitaler AV-Block beim Kind, Überwachung der fetalen Herzfrequenz."
+ },
+ {
+  "domain": "rheumatologie",
+  "front": "Welche Bildgebung zeigt eine frühe Sakroiliitis?",
+  "back": "MRT der Iliosakralgelenke mit Knochenmarködem. Röntgenveränderungen kommen spät."
+ },
+ {
+  "domain": "rheumatologie",
+  "front": "Therapie der axialen Spondyloarthritis?",
+  "back": "NSAR zuerst, bei Versagen TNF-Inhibitor oder IL-17-Inhibitor."
+ },
+ {
+  "domain": "rheumatologie",
+  "front": "Wichtige extraartikuläre Manifestation bei HLA-B27-positiven Patienten?",
+  "back": "Akute Uveitis anterior mit rotem, schmerzhaftem Auge, rasche augenärztliche Behandlung nötig."
+ },
+ {
+  "domain": "rheumatologie",
+  "front": "Therapie der sklerodermischen Nierenkrise?",
+  "back": "ACE-Hemmer sofort. Höhere Glukokortikoiddosen erhöhen das Risiko und werden vermieden."
+ },
+ {
+  "domain": "rheumatologie",
+  "front": "Welcher Antikörper ist mit der diffusen Sklerodermie und Lungenfibrose verknüpft?",
+  "back": "Anti-Scl-70 (Topoisomerase I). Anti-Zentromer passt zur limitierten Form."
+ },
+ {
+  "domain": "rheumatologie",
+  "front": "Was ist die Pathergie bei Morbus Behçet?",
+  "back": "Pustelbildung 24 bis 48 Stunden nach einem Nadelstich in die Haut."
+ },
+ {
+  "domain": "rheumatologie",
+  "front": "Welche Kristalle bei Chondrokalzinose?",
+  "back": "Calciumpyrophosphat. Röntgen: Verkalkungen von Meniskus und Gelenkknorpel."
+ },
+ {
+  "domain": "rheumatologie",
+  "front": "Welche Therapie ist bei Fibromyalgie vorrangig?",
+  "back": "Aufklärung und regelmäßiges aerobes Training. Opioide und Glukokortikoide werden nicht empfohlen."
+ },
+ {
+  "domain": "immunologie_allergie",
+  "front": "Adrenalin i.m. bei Anaphylaxie, Erwachsene",
+  "back": "0,3 bis 0,5 mg i.m. (Lösung 1 mg/ml unverdünnt) in den lateralen Oberschenkel."
+ },
+ {
+  "domain": "immunologie_allergie",
+  "front": "Adrenalin i.m. bei Anaphylaxie, Kinder",
+  "back": "0,01 mg pro kg Körpergewicht i.m."
+ },
+ {
+  "domain": "immunologie_allergie",
+  "front": "Injektionsort bei Anaphylaxie",
+  "back": "Außenseite des Oberschenkels."
+ },
+ {
+  "domain": "immunologie_allergie",
+  "front": "Schweregrad nach Ring und Messmer, Grad III",
+  "back": "Bronchospasmus, Schock oder Bewusstseinsverlust."
+ },
+ {
+  "domain": "immunologie_allergie",
+  "front": "Schweregrad nach Ring und Messmer, Grad IV",
+  "back": "Herz-Kreislauf-Stillstand."
+ },
+ {
+  "domain": "immunologie_allergie",
+  "front": "Lagerung bei Anaphylaxie mit Schock",
+  "back": "Flach mit hochgelagerten Beinen. Bei Atemnot sitzend."
+ },
+ {
+  "domain": "immunologie_allergie",
+  "front": "Zusatztherapie bei Anaphylaxie",
+  "back": "Sauerstoff, Volumen, inhalatives Beta-2-Mimetikum, Antihistaminikum und Glukokortikoid."
+ },
+ {
+  "domain": "immunologie_allergie",
+  "front": "Biphasische Anaphylaxie",
+  "back": "Zweite Reaktion nach scheinbarer Besserung. Deshalb Beobachtung über Stunden."
+ },
+ {
+  "domain": "immunologie_allergie",
+  "front": "Tryptase bei Anaphylaxie",
+  "back": "Probe etwa 1 bis 3 Stunden nach Beginn, Basalwert später ergänzen."
+ },
+ {
+  "domain": "immunologie_allergie",
+  "front": "Betablocker und Anaphylaxie",
+  "back": "Abgeschwächte Adrenalinwirkung. Glucagon ist eine Option."
+ },
+ {
+  "domain": "immunologie_allergie",
+  "front": "Typ I der Überempfindlichkeit",
+  "back": "Soforttyp, IgE und Mastzellen, zum Beispiel Anaphylaxie."
+ },
+ {
+  "domain": "immunologie_allergie",
+  "front": "Typ II der Überempfindlichkeit",
+  "back": "Zytotoxisch, IgG oder IgM gegen Zelloberflächen, zum Beispiel autoimmune hämolytische Anämie."
+ },
+ {
+  "domain": "immunologie_allergie",
+  "front": "Typ III der Überempfindlichkeit",
+  "back": "Immunkomplexe, zum Beispiel Serumkrankheit und SLE-Nephritis."
+ },
+ {
+  "domain": "immunologie_allergie",
+  "front": "Typ IV der Überempfindlichkeit",
+  "back": "Verzögerter Typ, T-Zellen, zum Beispiel Kontaktekzem."
+ },
+ {
+  "domain": "immunologie_allergie",
+  "front": "Hereditäres Angioödem",
+  "back": "C1-Esterase-Inhibitor-Mangel, Bradykinin. Therapie mit C1-INH oder Icatibant, kein Ansprechen auf Antihistaminika."
+ },
+ {
+  "domain": "immunologie_allergie",
+  "front": "ACE-Hemmer und Angioödem",
+  "back": "ACE-Hemmer können bradykininvermittelte Schwellungen auslösen und werden abgesetzt."
+ },
+ {
+  "domain": "immunologie_allergie",
+  "front": "Häufigster primärer Immundefekt",
+  "back": "Selektiver IgA-Mangel."
+ },
+ {
+  "domain": "immunologie_allergie",
+  "front": "Lebendimpfung bei Immunsuppression",
+  "back": "In der Regel kontraindiziert. Totimpfstoffe sind sicher."
+ },
+ {
+  "domain": "immunologie_allergie",
+  "front": "TNF-Hemmer, Vorabscreening",
+  "back": "Latente Tuberkulose (IGRA) und Hepatitis B."
+ },
+ {
+  "domain": "immunologie_allergie",
+  "front": "Hyperakute Abstoßung",
+  "back": "Minuten bis Stunden, durch präformierte Antikörper."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Welche Dauer und Symptome verlangt die depressive Episode nach ICD-10?",
+  "back": "Mindestens zwei Wochen mit Hauptsymptomen gedrückte Stimmung, Interessenverlust und Antriebsmangel plus Zusatzsymptome; Schweregrad nach Anzahl."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Wann setzt die Wirkung eines Antidepressivums meist ein?",
+  "back": "Nach etwa zwei bis vier Wochen. Zu frühes Wechseln oder Dosissteigern ist nicht sinnvoll."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Erhöht Nachfragen nach Suizidgedanken das Risiko?",
+  "back": "Nein. Offenes, direktes Nachfragen steigert das Risiko nicht und wirkt oft entlastend."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Stärkster Risikofaktor für einen Suizid?",
+  "back": "Ein früherer Suizidversuch. Weitere: männliches Geschlecht, Alter, Alleinleben, Alkohol, Hoffnungslosigkeit, Zugang zu Mitteln."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Was sind Symptome ersten Ranges nach Schneider?",
+  "back": "Dialogisierende Stimmen, Gedankenlautwerden, Gedankeneingebung, Wahnwahrnehmung und Willensbeeinflussung."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Wann ist Clozapin indiziert?",
+  "back": "Bei therapieresistenter Schizophrenie nach zwei erfolglosen Antipsychotika; Blutbild in den ersten 18 Wochen wöchentlich."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Wichtigste Nebenwirkungen von Clozapin?",
+  "back": "Agranulozytose, Myokarditis, Hypersalivation, Obstipation bis Ileus, Krampfschwelle gesenkt, Gewichtszunahme."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Therapie der Frühdyskinesie unter Haloperidol?",
+  "back": "Biperiden intravenös; auslösendes Antipsychotikum überdenken."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Therapie der Akathisie?",
+  "back": "Dosisreduktion, Propranolol oder niedrig dosiertes Benzodiazepin."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Wie geht man bei Spätdyskinesie vor?",
+  "back": "Auf ein Antipsychotikum mit geringem Risiko umstellen, etwa Clozapin oder Quetiapin; keine Anticholinergika."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Leitsymptome des malignen neuroleptischen Syndroms?",
+  "back": "Hohes Fieber, Rigor, Bewusstseinsstörung, vegetative Instabilität und stark erhöhte CK, meist nach Tagen bis Wochen."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Therapie des malignen neuroleptischen Syndroms?",
+  "back": "Antipsychotikum absetzen, Kühlung, Volumen, intensivmedizinische Überwachung, Benzodiazepine, bei Bedarf Dantrolen oder Bromocriptin."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Leitsymptome des Serotoninsyndroms?",
+  "back": "Beginn binnen 24 Stunden mit Klonus, Hyperreflexie, Tremor, Mydriasis, Schwitzen, Diarrhoe und Fieber."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Therapie des Serotoninsyndroms?",
+  "back": "Auslösende Substanzen absetzen, Benzodiazepine, Kühlung, bei Persistenz Cyproheptadin."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Zielspiegel Lithium in der Erhaltungstherapie?",
+  "back": "Etwa 0,6 bis 0,8 mmol/l, gemessen etwa zwölf Stunden nach der letzten Einnahme."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Welche Medikamente erhöhen den Lithiumspiegel?",
+  "back": "NSAR, ACE-Hemmer, Sartane und Thiazide; auch Dehydratation und Niereninsuffizienz."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Typische Nebenwirkungen von Lithium?",
+  "back": "Tremor, nephrogener Diabetes insipidus, Hypothyreose, Gewichtszunahme; Risiko für Ebstein-Anomalie in der Schwangerschaft."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Therapie einer schweren Lithiumvergiftung?",
+  "back": "Absetzen, Volumen und Hämodialyse. Aktivkohle bindet Lithium kaum."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Wie verläuft der Alkoholentzug zeitlich?",
+  "back": "Tremor ab 6 bis 24 Stunden, Krämpfe 12 bis 48 Stunden, Delirium tremens 48 bis 72 Stunden."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Was geben Sie bei Verdacht auf Wernicke-Enzephalopathie?",
+  "back": "Thiamin parenteral, vor oder mit Glukose. Trias: Augenbewegungsstörung, Ataxie, Verwirrtheit."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Medikamente im Alkoholentzug?",
+  "back": "Benzodiazepine oder Clomethiazol unter stationären Bedingungen; Haloperidol nur ergänzend."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Welche Skala steuert die Therapie im Alkoholentzug?",
+  "back": "Die CIWA-Ar. Werte über etwa 15 sprechen für einen schweren Entzug."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Delir bei Parkinson: welches Antipsychotikum?",
+  "back": "Quetiapin oder Clozapin. Haloperidol, Metoclopramid und Risperidon verschlechtern die Motorik."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Voraussetzungen einer ärztlichen Zwangsmaßnahme?",
+  "back": "Einwilligungsunfähigkeit, Überzeugungsversuch, drohender erheblicher Schaden, Ultima Ratio und Genehmigung des Betreuungsgerichts."
+ },
+ {
+  "domain": "psychiatrie",
+  "front": "Warum wird in den ersten Wochen eines Antidepressivums engmaschig kontrolliert?",
+  "back": "Der Antrieb kann vor der Stimmung steigen, bei jungen Patienten steigt die Suizidalität."
+ },
+ {
+  "domain": "intoxikation_notfall",
+  "front": "Antidot bei Paracetamolvergiftung?",
+  "back": "Acetylcystein, möglichst früh. Bei bekanntem Zeitpunkt entscheidet das Rumack-Matthew-Nomogramm ab 4 Stunden nach Einnahme."
+ },
+ {
+  "domain": "intoxikation_notfall",
+  "front": "Wann ist das Rumack-Matthew-Nomogramm nicht anwendbar?",
+  "back": "Bei unbekanntem Einnahmezeitpunkt, wiederholter Einnahme über Stunden oder Tage und retardierten Präparaten. Dann wird nach Klinik und Laborwerten behandelt."
+ },
+ {
+  "domain": "intoxikation_notfall",
+  "front": "Acetylcystein-Schema i.v. beim Erwachsenen?",
+  "back": "150 mg/kg über 1 Stunde, 50 mg/kg über 4 Stunden, dann 100 mg/kg über 16 Stunden."
+ },
+ {
+  "domain": "intoxikation_notfall",
+  "front": "Welches Organ schädigt Paracetamol im Überdosis-Fall?",
+  "back": "Die Leber (zentrolobuläre Nekrose durch den Metaboliten NAPQI bei erschöpftem Glutathion)."
+ },
+ {
+  "domain": "intoxikation_notfall",
+  "front": "Opioid-Trias?",
+  "back": "Miosis, Atemdepression und Bewusstseinsminderung. Antidot ist Naloxon."
+ },
+ {
+  "domain": "intoxikation_notfall",
+  "front": "Warum Naloxon titrieren?",
+  "back": "Zu hohe Dosen lösen bei Abhängigen ein akutes Entzugssyndrom aus. Ziel ist eine ausreichende Spontanatmung."
+ },
+ {
+  "domain": "intoxikation_notfall",
+  "front": "Wirkdauer von Naloxon im Vergleich zu vielen Opioiden?",
+  "back": "Naloxon wirkt etwa 30 bis 90 Minuten und damit kürzer als viele Opioide. Die Atemdepression kann zurückkehren, Überwachung ist nötig."
+ },
+ {
+  "domain": "intoxikation_notfall",
+  "front": "Antidot bei Benzodiazepinintoxikation und seine Gefahr?",
+  "back": "Flumazenil. Es kann Krampfanfälle auslösen (Epilepsie, Dauereinnahme, Trizyklika) und wirkt kürzer als viele Benzodiazepine."
+ },
+ {
+  "domain": "intoxikation_notfall",
+  "front": "Warum zeigt die Pulsoxymetrie bei CO-Vergiftung falsch normale Werte?",
+  "back": "Sie unterscheidet Carboxyhämoglobin nicht von Oxyhämoglobin. Beweisend ist die CO-Oxymetrie in der Blutgasanalyse."
+ },
+ {
+  "domain": "intoxikation_notfall",
+  "front": "Therapie der CO-Vergiftung?",
+  "back": "Eigenschutz, aus der Gefahrenzone retten und 100 Prozent Sauerstoff mit Reservoirmaske. Hyperbare Sauerstofftherapie wird in schweren Fällen erwogen."
+ },
+ {
+  "domain": "intoxikation_notfall",
+  "front": "Halbwertszeit von COHb unter Raumluft und unter reinem Sauerstoff?",
+  "back": "Etwa 4 bis 6 Stunden unter Raumluft, etwa 60 bis 90 Minuten unter 100 Prozent Sauerstoff."
+ },
+ {
+  "domain": "intoxikation_notfall",
+  "front": "Therapie der Methanol- und Ethylenglykolvergiftung?",
+  "back": "Fomepizol (hemmt die Alkoholdehydrogenase) und Hämodialyse bei schwerer Azidose, Methanol zusätzlich Folsäure."
+ },
+ {
+  "domain": "intoxikation_notfall",
+  "front": "Toxischer Metabolit von Methanol und von Ethylenglykol?",
+  "back": "Methanol wird zu Ameisensäure (Formiat), Ethylenglykol zu Oxalsäure. Folgen: Sehnervschädigung und Azidose bzw. Nierenversagen."
+ },
+ {
+  "domain": "intoxikation_notfall",
+  "front": "Berechnung der Anionenlücke?",
+  "back": "Natrium minus Chlorid minus Bikarbonat. Normal etwa 8 bis 16 mmol/l, erhöht bei Methanol, Ethylenglykol und Salicylaten."
+ },
+ {
+  "domain": "intoxikation_notfall",
+  "front": "Typische Zeichen einer Digitalisvergiftung?",
+  "back": "Übelkeit, Gelbsehen, Bradyarrhythmien, AV-Block, Kammerextrasystolen im Bigeminus. Antidot: Digitalis-Antitoxin (Fab-Fragmente)."
+ },
+ {
+  "domain": "intoxikation_notfall",
+  "front": "Wie beeinflusst Kalium die Digitaliswirkung?",
+  "back": "Hypokaliämie verstärkt die Wirkung, weil Digitalis den Kaliumbindungsplatz der Na-K-ATPase leichter besetzt. Kalium ist zu kontrollieren."
+ },
+ {
+  "domain": "intoxikation_notfall",
+  "front": "Cholinerges Toxidrom (Organophosphate)?",
+  "back": "Miosis, Speichelfluss, Bronchorrhoe, Bradykardie, Faszikulationen. Therapie: Atropin bis zur trockenen Bronchialsekretion, Obidoxim früh."
+ },
+ {
+  "domain": "intoxikation_notfall",
+  "front": "Therapie der Trizyklika-Intoxikation mit breitem QRS-Komplex?",
+  "back": "Natriumbikarbonat intravenös. Flumazenil und Physostigmin sind wegen der Krampfgefahr nicht Mittel der ersten Wahl."
+ },
+ {
+  "domain": "intoxikation_notfall",
+  "front": "Antidot bei Betablocker- und bei Calciumantagonistenintoxikation?",
+  "back": "Betablocker: Glukagon. Calciumantagonisten: Calcium intravenös, bei schwerem Verlauf hochdosiert Insulin mit Glukose."
+ },
+ {
+  "domain": "intoxikation_notfall",
+  "front": "Wann ist Aktivkohle sinnvoll?",
+  "back": "Innerhalb etwa der ersten Stunde bei wachem Patienten mit geschütztem Atemweg und Substanzen, die gut gebunden werden."
+ },
+ {
+  "domain": "intoxikation_notfall",
+  "front": "Wann ist Aktivkohle unwirksam oder schädlich?",
+  "back": "Bei Lithium, Eisen, Alkoholen, Säuren und Laugen sowie bei Bewusstlosen ohne Atemwegsschutz."
+ },
+ {
+  "domain": "intoxikation_notfall",
+  "front": "Vorgehen bei Ingestion von Rohrreiniger oder Lauge?",
+  "back": "Kein Erbrechen, keine Neutralisation. Mund ausspülen, Giftinformationszentrum und Endoskopie zur Beurteilung."
+ },
+ {
+  "domain": "intoxikation_notfall",
+  "front": "Hauptrisiko bei Aufnahme von Lampenöl?",
+  "back": "Aspiration mit chemischer Pneumonie. Kein Erbrechen auslösen."
+ },
+ {
+  "domain": "intoxikation_notfall",
+  "front": "Antidot bei Cyanidvergiftung (Rauchgas)?",
+  "back": "Hydroxocobalamin 5 g intravenös. Hinweise: Bewusstlosigkeit und deutlich erhöhtes Laktat nach Brand."
+ },
+ {
+  "domain": "intoxikation_notfall",
+  "front": "Antidot bei Methämoglobinämie?",
+  "back": "Methylenblau intravenös. Typisch: Zyanose mit normalem pO2, schokoladenbraunes Blut."
+ },
+ {
+  "domain": "intoxikation_notfall",
+  "front": "Antidot bei Eisenvergiftung und bei Isoniazidvergiftung?",
+  "back": "Eisen: Deferoxamin. Isoniazid: Pyridoxin (Vitamin B6), zusätzlich Benzodiazepine bei Krampfanfällen."
+ },
+ {
+  "domain": "intoxikation_notfall",
+  "front": "Antidot bei Heparin und bei Methotrexat?",
+  "back": "Heparin: Protamin. Methotrexat: Folinsäure (Calciumfolinat), bei schwerer Intoxikation Glucarpidase."
+ },
+ {
+  "domain": "intoxikation_notfall",
+  "front": "Antidot bei Paracetamolvergiftung und Zeitfenster?",
+  "back": "Acetylcystein intravenös, möglichst innerhalb von 8 bis 10 Stunden nach Einnahme; Therapieentscheidung nach Rumack-Matthew-Nomogramm und Plasmaspiegel."
+ },
+ {
+  "domain": "intoxikation_notfall",
+  "front": "Lithiumintoxikation: Therapie?",
+  "back": "Natriumchlorid-Infusion, Hämodialyse bei schwerem Verlauf. Aktivkohle bindet Lithium nicht, Thiazide erhöhen den Spiegel."
+ },
+ {
+  "domain": "intoxikation_notfall",
+  "front": "Reihenfolge bei Alkoholiker mit Hypoglykämie?",
+  "back": "Thiamin zuerst oder zusammen mit Glukose, um eine Wernicke-Enzephalopathie zu vermeiden."
+ },
+ {
+  "domain": "intoxikation_notfall",
+  "front": "Hypoglykämie unter Sulfonylharnstoff, die auf Glukose nur kurz anspricht?",
+  "back": "Octreotid hemmt die Insulinfreisetzung. Wegen langer Wirkdauer ist eine Überwachung über viele Stunden nötig."
+ },
+ {
+  "domain": "intoxikation_notfall",
+  "front": "Adrenalin-Dosis bei Anaphylaxie?",
+  "back": "Erwachsene 0,5 mg intramuskulär, Kinder 0,01 mg/kg intramuskulär, am seitlichen Oberschenkel. Bei Bedarf nach 5 bis 15 Minuten wiederholen."
+ },
+ {
+  "domain": "intoxikation_notfall",
+  "front": "Warum Nachbeobachtung nach Anaphylaxie?",
+  "back": "Es gibt biphasische Verläufe mit erneutem Aufflammen nach Stunden. Beobachtung über mehrere Stunden, bei schwerer Reaktion länger."
+ },
+ {
+  "domain": "intoxikation_notfall",
+  "front": "Reanimation Erwachsener nach ERC: Kompression und Verhältnis?",
+  "back": "5 bis 6 cm tief, 100 bis 120 pro Minute, Verhältnis 30 Kompressionen zu 2 Beatmungen. Adrenalin 1 mg und Amiodaron 300 mg bei VF nach dem dritten Schock."
+ },
+ {
+  "domain": "intoxikation_notfall",
+  "front": "Welche reversiblen Ursachen merkt man sich in der Reanimation?",
+  "back": "Vier H und vier T. Zu den T gehören Tamponade, Tension-Pneumothorax, Thrombose und Toxine."
+ },
+ {
+  "domain": "urologie",
+  "front": "Zeitfenster der Hodenrettung bei Torsion?",
+  "back": "Etwa sechs Stunden, danach sinkt die Rettungsquote rasch."
+ },
+ {
+  "domain": "urologie",
+  "front": "Prehn-Zeichen?",
+  "back": "Schmerzlinderung beim Anheben des Hodens spricht für Epididymitis, keine Linderung für Torsion."
+ },
+ {
+  "domain": "urologie",
+  "front": "Therapie der Epididymitis beim jungen Mann?",
+  "back": "Ceftriaxon plus Doxycyclin, Partner mitbehandeln, Schonung und Hochlagern."
+ },
+ {
+  "domain": "urologie",
+  "front": "Typischer Erreger der Epididymitis beim älteren Mann?",
+  "back": "Escherichia coli bei Blasenentleerungsstörung."
+ },
+ {
+  "domain": "urologie",
+  "front": "Initialtherapie der BPH mit Beschwerden?",
+  "back": "Alpha-1-Blocker wie Tamsulosin; 5-Alpha-Reduktase-Hemmer bei größerer Prostata."
+ },
+ {
+  "domain": "urologie",
+  "front": "Wirkung von Finasterid auf den PSA?",
+  "back": "Senkt PSA nach 6 bis 12 Monaten um etwa die Hälfte; Wert zur Beurteilung verdoppeln."
+ },
+ {
+  "domain": "urologie",
+  "front": "Nebenwirkung von Alpha-Blockern?",
+  "back": "Orthostatische Hypotonie, retrograde Ejakulation, Floppy-Iris-Syndrom bei Katarakt-OP."
+ },
+ {
+  "domain": "urologie",
+  "front": "Erste Maßnahme beim akuten Harnverhalt?",
+  "back": "Entlastung der Blase mit Katheter, danach Diurese und Elektrolyte beobachten."
+ },
+ {
+  "domain": "urologie",
+  "front": "Was ist die postobstruktive Diurese?",
+  "back": "Starke Urinausscheidung nach Entlastung einer Stauung; Flüssigkeit und Elektrolyte bilanzieren."
+ },
+ {
+  "domain": "urologie",
+  "front": "PSA-Anstieg ohne Karzinom, Beispiele?",
+  "back": "Prostatitis, Harnwegsinfekt, Katheter, mechanische Reizung, Ejakulation."
+ },
+ {
+  "domain": "urologie",
+  "front": "Gleason 3+4 und 4+3, ISUP-Grad?",
+  "back": "3+4 entspricht ISUP 2, 4+3 entspricht ISUP 3."
+ },
+ {
+  "domain": "urologie",
+  "front": "Typische Metastasen des Prostatakarzinoms?",
+  "back": "Osteoblastische Knochenmetastasen in Wirbelsäule und Becken."
+ },
+ {
+  "domain": "urologie",
+  "front": "Was ist das Flare-Phänomen?",
+  "back": "Initialer Testosteronanstieg durch LHRH-Agonisten; Antiandrogen schützt davor."
+ },
+ {
+  "domain": "urologie",
+  "front": "Leitsymptom des Blasenkarzinoms?",
+  "back": "Schmerzlose Makrohämaturie, besonders bei Rauchern."
+ },
+ {
+  "domain": "urologie",
+  "front": "Risikofaktoren des Urothelkarzinoms?",
+  "back": "Rauchen und aromatische Amine."
+ },
+ {
+  "domain": "urologie",
+  "front": "Therapie nicht muskelinvasiver Hochrisiko-Blasentumoren?",
+  "back": "TUR-B, danach intravesikale BCG-Instillation."
+ },
+ {
+  "domain": "urologie",
+  "front": "Zeichen einer glomerulären Hämaturie?",
+  "back": "Dysmorphe Erythrozyten, Erythrozytenzylinder, Proteinurie."
+ },
+ {
+  "domain": "urologie",
+  "front": "Therapie der Paraphimose?",
+  "back": "Notfall: manuelle Reposition, bei Misserfolg dorsale Inzision."
+ },
+ {
+  "domain": "urologie",
+  "front": "Therapie der kindlichen Phimose?",
+  "back": "Kortikoidsalbe lokal, bei Misserfolg Zirkumzision oder Plastik."
+ },
+ {
+  "domain": "urologie",
+  "front": "Infizierte Harnstauung mit Sepsis, Vorgehen?",
+  "back": "Blutkulturen, Antibiotika innerhalb einer Stunde, Volumen, Entlastung per Schiene oder Nephrostomie."
+ },
+ {
+  "domain": "urologie",
+  "front": "Punkte des qSOFA?",
+  "back": "Atemfrequenz mindestens 22, systolischer Druck höchstens 100 mmHg, veränderte Bewusstseinslage."
+ },
+ {
+  "domain": "urologie",
+  "front": "IPSS: Einteilung?",
+  "back": "0 bis 7 leicht, 8 bis 19 mäßig, 20 bis 35 schwer."
+ },
+ {
+  "domain": "urologie",
+  "front": "Warum PDE-5-Hemmer nicht zu Nitraten?",
+  "back": "Gefahr schwerer Hypotonie."
+ },
+ {
+  "domain": "urologie",
+  "front": "Befund bei Torsion der Appendix testis?",
+  "back": "Blue-dot-Zeichen, erhaltener Kremasterreflex, konservative Behandlung."
+ },
+ {
+  "domain": "urologie",
+  "front": "Welche Altersgipfel hat die Hodentorsion?",
+  "back": "Neugeborene und Pubertät."
+ },
+ {
+  "domain": "nephrolithiasis_harnwege",
+  "front": "Erstes Analgetikum bei Nierenkolik?",
+  "back": "Ein NSAR wie Diclofenac oder Ibuprofen; bei Kontraindikation Metamizol, bei Versagen ein Opioid."
+ },
+ {
+  "domain": "nephrolithiasis_harnwege",
+  "front": "Erste Bildgebung bei Nierenkolik?",
+  "back": "Sonographie. Bei unklarem Befund ein Nativ-CT in Low-dose-Technik ohne Kontrastmittel."
+ },
+ {
+  "domain": "nephrolithiasis_harnwege",
+  "front": "Welcher Steintyp ist röntgentransparent?",
+  "back": "Harnsäurestein. Er ist in Sonographie und CT sichtbar."
+ },
+ {
+  "domain": "nephrolithiasis_harnwege",
+  "front": "Häufigster Nierensteintyp?",
+  "back": "Calciumoxalat. Rezidivprophylaxe: Urinvolumen 2 bis 2,5 Liter täglich, normale Calciumzufuhr."
+ },
+ {
+  "domain": "nephrolithiasis_harnwege",
+  "front": "Wie sieht ein Struvitstein aus, und wodurch entsteht er?",
+  "back": "Korallenstein bei alkalischem Urin durch harnstoffspaltende Keime wie Proteus; Therapie: Sanierung und Antibiotika."
+ },
+ {
+  "domain": "nephrolithiasis_harnwege",
+  "front": "Wie behandeln Sie Harnsäuresteine?",
+  "back": "Urin auf pH 6,2 bis 6,8 alkalisieren, reichlich trinken, purinarme Ernährung, bei Bedarf Allopurinol."
+ },
+ {
+  "domain": "nephrolithiasis_harnwege",
+  "front": "Wodurch erkennt man Cystinsteine?",
+  "back": "Hexagonale Kristalle, positiver Nitroprussid-Test, familiäre Häufung; Therapie: über drei Liter Trinkmenge und Alkalisierung."
+ },
+ {
+  "domain": "nephrolithiasis_harnwege",
+  "front": "Wann geht ein Ureterstein meist spontan ab?",
+  "back": "Steine bis etwa 5 mm gehen meist spontan ab; ein Alpha-Blocker kann bei distalen Steinen helfen."
+ },
+ {
+  "domain": "nephrolithiasis_harnwege",
+  "front": "Wann ist die Nierenkolik ein Notfall?",
+  "back": "Bei Fieber mit Harnstau, Einzelniere, Nierenversagen oder therapieresistentem Schmerz: sofort entlasten."
+ },
+ {
+  "domain": "nephrolithiasis_harnwege",
+  "front": "Wie entlastet man einen infizierten gestauten Harntrakt?",
+  "back": "Mit Harnleiterschiene oder perkutaner Nephrostomie; die Steinsanierung erfolgt später."
+ },
+ {
+  "domain": "nephrolithiasis_harnwege",
+  "front": "Wann ist die Stoßwellenlithotripsie kontraindiziert?",
+  "back": "Bei Schwangerschaft, Harnwegsinfekt, Gerinnungsstörung, Aortenaneurysma oder distaler Obstruktion."
+ },
+ {
+  "domain": "nephrolithiasis_harnwege",
+  "front": "Bildgebung bei Nierenkolik in der Schwangerschaft?",
+  "back": "Sonographie, bei Bedarf MRT ohne Kontrastmittel; Röntgen und CT möglichst meiden."
+ },
+ {
+  "domain": "nephrolithiasis_harnwege",
+  "front": "Warum wird bei Calciumsteinen die Calciumzufuhr nicht gesenkt?",
+  "back": "Normale Calciumzufuhr bindet Oxalat im Darm; Restriktion erhöht die Oxalataufnahme und das Risiko."
+ },
+ {
+  "domain": "nephrolithiasis_harnwege",
+  "front": "Medikament bei Hyperkalziurie?",
+  "back": "Hydrochlorothiazid, es senkt die Calciumausscheidung; Schleifendiuretika steigern sie."
+ },
+ {
+  "domain": "nephrolithiasis_harnwege",
+  "front": "Erstlinientherapie der unkomplizierten Zystitis?",
+  "back": "Fosfomycin 3 g einmalig, Nitrofurantoin über 5 Tage, Nitroxolin oder Pivmecillinam; Fluorchinolone nicht zuerst."
+ },
+ {
+  "domain": "nephrolithiasis_harnwege",
+  "front": "Wann wird eine asymptomatische Bakteriurie behandelt?",
+  "back": "In der Schwangerschaft und vor urologischen Eingriffen mit Schleimhautverletzung, sonst nicht."
+ },
+ {
+  "domain": "nephrolithiasis_harnwege",
+  "front": "Therapie der unkomplizierten Pyelonephritis?",
+  "back": "Urinkultur, dann oral nach Resistenzlage über 7 bis 10 Tage; keine Fosfomycin-Einmalgabe."
+ },
+ {
+  "domain": "nephrolithiasis_harnwege",
+  "front": "Warum bleibt der Nitrittest manchmal negativ?",
+  "back": "Enterokokken bilden kein Nitrit; zudem braucht es mindestens vier Stunden Verweildauer in der Blase."
+ },
+ {
+  "domain": "nephrolithiasis_harnwege",
+  "front": "Welche Maßnahmen gehören zur Urosepsisbehandlung?",
+  "back": "Blutkulturen, Breitspektrumantibiotikum binnen einer Stunde, Volumen und Entlastung des Harntrakts."
+ },
+ {
+  "domain": "nephrolithiasis_harnwege",
+  "front": "Welches Antibiotikum ist in der Schwangerschaft bei Harnwegsinfekt geeignet?",
+  "back": "Fosfomycin oder Cephalosporine wie Cefuroxim; Fluorchinolone, Tetrazykline und Trimethoprim im ersten Trimenon meiden."
+ },
+ {
+  "domain": "gyn_geburtshilfe_notfaelle",
+  "front": "Definition postpartale Hämorrhagie",
+  "back": "Blutverlust über 500 ml nach vaginaler Geburt, über 1000 ml nach Sectio."
+ },
+ {
+  "domain": "gyn_geburtshilfe_notfaelle",
+  "front": "Die vier T der postpartalen Blutung",
+  "back": "Tonus (Atonie), Trauma (Geburtsverletzung), Tissue (Plazentareste), Thrombin (Gerinnungsstörung)."
+ },
+ {
+  "domain": "gyn_geburtshilfe_notfaelle",
+  "front": "Häufigste Ursache der postpartalen Blutung",
+  "back": "Die Uterusatonie."
+ },
+ {
+  "domain": "gyn_geburtshilfe_notfaelle",
+  "front": "Welches Uterotonikum ist bei Präeklampsie kontraindiziert?",
+  "back": "Methylergometrin, weil es die Gefäße verengt und den Blutdruck steigert."
+ },
+ {
+  "domain": "gyn_geburtshilfe_notfaelle",
+  "front": "Tranexamsäure bei postpartaler Blutung",
+  "back": "1 g i.v., möglichst früh, spätestens innerhalb von drei Stunden nach der Geburt."
+ },
+ {
+  "domain": "gyn_geburtshilfe_notfaelle",
+  "front": "Maßnahmen bei Atonie, in Reihenfolge",
+  "back": "Fundusmassage oder bimanuelle Kompression, Blase entleeren, Oxytocin, weitere Uterotonika, Ballontamponade, operative Verfahren."
+ },
+ {
+  "domain": "gyn_geburtshilfe_notfaelle",
+  "front": "Blutung bei festem Uterus nach der Geburt",
+  "back": "Geburtsverletzung suchen (Zervix, Scheide, Damm) und nähen."
+ },
+ {
+  "domain": "gyn_geburtshilfe_notfaelle",
+  "front": "Uterusinversion: Vorgehen",
+  "back": "Rasche manuelle Reposition, Uterotonika erst danach, bei Schock Kreislaufstabilisierung."
+ },
+ {
+  "domain": "gyn_geburtshilfe_notfaelle",
+  "front": "Schockindex",
+  "back": "Herzfrequenz geteilt durch systolischen Blutdruck. Werte über 1 sprechen für relevanten Volumenverlust."
+ },
+ {
+  "domain": "gyn_geburtshilfe_notfaelle",
+  "front": "Präeklampsie, Definition",
+  "back": "Hypertonie nach der 20. SSW mit Proteinurie oder Organdysfunktion."
+ },
+ {
+  "domain": "gyn_geburtshilfe_notfaelle",
+  "front": "Schwere Hypertonie in der Schwangerschaft, Grenzwerte",
+  "back": "Systolisch ab 160 oder diastolisch ab 110 mmHg."
+ },
+ {
+  "domain": "gyn_geburtshilfe_notfaelle",
+  "front": "Antihypertensiva in der Schwangerschaft",
+  "back": "Nifedipin retard, Labetalol, Urapidil, Methyldopa. Kontraindiziert: ACE-Hemmer und Sartane."
+ },
+ {
+  "domain": "gyn_geburtshilfe_notfaelle",
+  "front": "ASS-Prophylaxe bei hohem Präeklampsierisiko",
+  "back": "Niedrig dosierte ASS (zum Beispiel 150 mg abends) ab etwa der 12. SSW."
+ },
+ {
+  "domain": "gyn_geburtshilfe_notfaelle",
+  "front": "Magnesiumsulfat bei Eklampsie, Dosierung",
+  "back": "Aufsättigung 4 bis 6 g über 15 bis 20 Minuten, dann 1 bis 2 g pro Stunde."
+ },
+ {
+  "domain": "gyn_geburtshilfe_notfaelle",
+  "front": "Erstes Zeichen der Magnesiumintoxikation",
+  "back": "Abschwächung bis Verlust der Patellarsehnenreflexe, später Atemdepression."
+ },
+ {
+  "domain": "gyn_geburtshilfe_notfaelle",
+  "front": "Antidot bei Magnesiumintoxikation",
+  "back": "Calciumgluconat 10 Prozent i.v., Magnesiuminfusion stoppen."
+ },
+ {
+  "domain": "gyn_geburtshilfe_notfaelle",
+  "front": "Kontrollen unter Magnesiumsulfat",
+  "back": "Reflexe, Atemfrequenz, Urinausscheidung (Magnesium wird renal eliminiert) und Serumspiegel."
+ },
+ {
+  "domain": "gyn_geburtshilfe_notfaelle",
+  "front": "Mittel der Wahl bei Eklampsie",
+  "back": "Magnesiumsulfat, nicht Diazepam oder Phenytoin."
+ },
+ {
+  "domain": "gyn_geburtshilfe_notfaelle",
+  "front": "HELLP-Syndrom, Bedeutung",
+  "back": "Hämolyse, erhöhte Leberenzyme, niedrige Thrombozyten."
+ },
+ {
+  "domain": "gyn_geburtshilfe_notfaelle",
+  "front": "Lungenreife bei drohender Frühgeburt",
+  "back": "Betamethason 12 mg i.m., zwei Gaben im Abstand von 24 Stunden."
+ },
+ {
+  "domain": "gyn_geburtshilfe_notfaelle",
+  "front": "Placenta praevia, typische Blutung",
+  "back": "Schmerzlos, hellrot, im dritten Trimenon. Keine digitale Untersuchung vor Klärung der Plazentalage."
+ },
+ {
+  "domain": "gyn_geburtshilfe_notfaelle",
+  "front": "Vorzeitige Plazentalösung, typische Zeichen",
+  "back": "Dauerschmerz, harter Uterus, dunkle Blutung, fetale Gefährdung, Risiko für Verbrauchskoagulopathie."
+ },
+ {
+  "domain": "gyn_geburtshilfe_notfaelle",
+  "front": "Vasa praevia, typisches Bild",
+  "back": "Blutung beim Blasensprung mit sofortiger fetaler Bradykardie. Notsectio."
+ },
+ {
+  "domain": "gyn_geburtshilfe_notfaelle",
+  "front": "Uterusruptur, typische Zeichen",
+  "back": "Plötzlicher Schmerz bei Zustand nach Sectio, Wehenstopp, fetale Bradykardie, Zurückweichen des vorangehenden Teils."
+ },
+ {
+  "domain": "gyn_geburtshilfe_notfaelle",
+  "front": "Erstmaßnahmen bei Schulterdystokie",
+  "back": "Hilfe rufen, McRoberts-Manöver, suprapubischer Druck. Kein Fundusdruck."
+ },
+ {
+  "domain": "gyn_geburtshilfe_notfaelle",
+  "front": "Innere Manöver bei Schulterdystokie",
+  "back": "Rubin II, Woods-Manöver, Entwicklung des hinteren Arms, Gaskin-Manöver."
+ },
+ {
+  "domain": "gyn_geburtshilfe_notfaelle",
+  "front": "Typische Komplikationen der Schulterdystokie",
+  "back": "Obere Armplexusparese (Erb), Klavikulafraktur, Hypoxie."
+ },
+ {
+  "domain": "gyn_geburtshilfe_notfaelle",
+  "front": "Nabelschnurvorfall, Sofortmaßnahmen",
+  "back": "Vorangehenden Teil manuell anheben, Knie-Ellenbogen-Lage, Blasenfüllung, Tokolyse, Notsectio."
+ },
+ {
+  "domain": "gyn_geburtshilfe_notfaelle",
+  "front": "Fruchtwasserembolie, Leitsymptome",
+  "back": "Akute Atemnot, Hypotonie, Zyanose, Krampf und Gerinnungsstörung während Geburt oder Sectio."
+ },
+ {
+  "domain": "gyn_geburtshilfe_notfaelle",
+  "front": "Reanimation in der Schwangerschaft",
+  "back": "Uterus manuell nach links verlagern, Defibrillation wie üblich, Notfall-Sectio bei fehlendem Kreislauf nach etwa vier Minuten."
+ },
+ {
+  "domain": "gyn_geburtshilfe_notfaelle",
+  "front": "Anti-D-Prophylaxe, Zeitpunkte",
+  "back": "300 µg in der 28. bis 30. SSW, innerhalb von 72 Stunden nach Geburt eines Rhesus-positiven Kindes und nach Blutung, Fruchtwasseruntersuchung oder Abort."
+ },
+ {
+  "domain": "gyn_geburtshilfe_notfaelle",
+  "front": "Kleihauer-Betke-Test",
+  "back": "Zählt fetale Erythrozyten im mütterlichen Blut und schätzt die nötige Anti-D-Dosis."
+ },
+ {
+  "domain": "gyn_geburtshilfe_notfaelle",
+  "front": "Extrauteringravidität, Therapie",
+  "back": "Stabil und niedriges hCG: Methotrexat oder Laparoskopie. Instabil: Notoperation."
+ },
+ {
+  "domain": "gyn_geburtshilfe_notfaelle",
+  "front": "Extrauteringravidität, häufigster Sitz",
+  "back": "Ampulle der Tube."
+ },
+ {
+  "domain": "gyn_geburtshilfe_notfaelle",
+  "front": "Placenta accreta, Risiko",
+  "back": "Praevia über einer Uterusnarbe: Plazentationsstörung möglich, Geburt im Zentrum mit Transfusionskapazität planen."
+ },
+ {
+  "domain": "gyn_schwangerschaft_vorsorge",
+  "front": "Naegele-Regel?",
+  "back": "Erster Tag der letzten Regel plus sieben Tage, minus drei Monate, plus ein Jahr."
+ },
+ {
+  "domain": "gyn_schwangerschaft_vorsorge",
+  "front": "Zeitfenster der drei Basis-Ultraschalle?",
+  "back": "9+0 bis 11+6, 19+0 bis 22+6 und 29+0 bis 32+6 Wochen."
+ },
+ {
+  "domain": "gyn_schwangerschaft_vorsorge",
+  "front": "Zeitfenster der Nackentransparenz?",
+  "back": "11+0 bis 13+6 Wochen."
+ },
+ {
+  "domain": "gyn_schwangerschaft_vorsorge",
+  "front": "Vorsorgerhythmus in der Schwangerschaft?",
+  "back": "Alle vier Wochen, in den letzten zwei Monaten alle zwei Wochen."
+ },
+ {
+  "domain": "gyn_schwangerschaft_vorsorge",
+  "front": "Zeitraum des GDM-Screenings?",
+  "back": "24+0 bis 27+6 Wochen."
+ },
+ {
+  "domain": "gyn_schwangerschaft_vorsorge",
+  "front": "Grenzwerte des 75-g-oGTT in der Schwangerschaft?",
+  "back": "Nüchtern 92, nach 1 Stunde 180, nach 2 Stunden 153 mg/dl; ein Wert genügt."
+ },
+ {
+  "domain": "gyn_schwangerschaft_vorsorge",
+  "front": "Erste Therapie bei Gestationsdiabetes?",
+  "back": "Ernährung, Bewegung, Blutzuckerselbstkontrolle, Insulin bei Zielverfehlung."
+ },
+ {
+  "domain": "gyn_schwangerschaft_vorsorge",
+  "front": "Rhesusprophylaxe in der Schwangerschaft?",
+  "back": "Anti-D in der 28. bis 30. Woche und nach der Geburt innerhalb von 72 Stunden bei Rh-positivem Kind."
+ },
+ {
+  "domain": "gyn_schwangerschaft_vorsorge",
+  "front": "Impfungen in der Schwangerschaft?",
+  "back": "Influenza und Pertussis (drittes Trimenon); Lebendimpfstoffe sind kontraindiziert."
+ },
+ {
+  "domain": "gyn_schwangerschaft_vorsorge",
+  "front": "Folsäure bei früherem Neuralrohrdefekt?",
+  "back": "Vier Milligramm täglich ab mindestens vier Wochen vor Konzeption bis 12. Woche."
+ },
+ {
+  "domain": "gyn_schwangerschaft_vorsorge",
+  "front": "Methotrexat in der Schwangerschaft?",
+  "back": "Teratogen, sofort absetzen, Folsäure geben, umstellen."
+ },
+ {
+  "domain": "gyn_schwangerschaft_vorsorge",
+  "front": "ACE-Hemmer in der Schwangerschaft?",
+  "back": "Fetotoxisch im zweiten und dritten Trimenon; Alternativen Methyldopa, Labetalol, Nifedipin."
+ },
+ {
+  "domain": "gyn_schwangerschaft_vorsorge",
+  "front": "Antikoagulation in der Schwangerschaft?",
+  "back": "Niedermolekulares Heparin; Phenprocoumon und DOAK vermeiden."
+ },
+ {
+  "domain": "gyn_schwangerschaft_vorsorge",
+  "front": "Therapie der Hyperemesis gravidarum?",
+  "back": "Rehydratation, Elektrolyte, Thiamin vor Glukose, Doxylamin plus Pyridoxin oder Dimenhydrinat."
+ },
+ {
+  "domain": "gyn_schwangerschaft_vorsorge",
+  "front": "Zervixkarzinom-Früherkennung?",
+  "back": "20 bis 34 Jahre jährlich Zytologie, ab 35 Jahren alle drei Jahre Ko-Test mit HPV."
+ },
+ {
+  "domain": "gyn_schwangerschaft_vorsorge",
+  "front": "HPV-Impfung laut STIKO?",
+  "back": "Mädchen und Jungen 9 bis 14 Jahre, zwei Dosen."
+ },
+ {
+  "domain": "gyn_schwangerschaft_vorsorge",
+  "front": "Mammographie-Screening?",
+  "back": "Frauen 50 bis 75 Jahre alle zwei Jahre."
+ },
+ {
+  "domain": "gyn_schwangerschaft_vorsorge",
+  "front": "Bedeutung von BI-RADS 4?",
+  "back": "Suspekt, histologische Sicherung durch Stanzbiopsie."
+ },
+ {
+  "domain": "gyn_schwangerschaft_vorsorge",
+  "front": "Notfallkontrazeption und Zeitfenster?",
+  "back": "Levonorgestrel bis 72 Stunden, Ulipristal bis 120 Stunden, Kupferspirale bis 5 Tage."
+ },
+ {
+  "domain": "gyn_schwangerschaft_vorsorge",
+  "front": "Kontraindikation der kombinierten Pille?",
+  "back": "Migräne mit Aura, Thromboseanamnese, Rauchen ab 35 Jahren, Hypertonie."
+ },
+ {
+  "domain": "paediatrie_entwicklung_neonatologie",
+  "front": "Wann findet die U2 statt?",
+  "back": "Zwischen dem 3. und 10. Lebenstag."
+ },
+ {
+  "domain": "paediatrie_entwicklung_neonatologie",
+  "front": "Wann findet die U3 statt und was gehört dazu?",
+  "back": "In der 4. bis 5. Lebenswoche, mit Hüftsonographie."
+ },
+ {
+  "domain": "paediatrie_entwicklung_neonatologie",
+  "front": "Wann findet die U6 statt?",
+  "back": "Im 10. bis 12. Lebensmonat."
+ },
+ {
+  "domain": "paediatrie_entwicklung_neonatologie",
+  "front": "Wann findet die U9 statt?",
+  "back": "Im 60. bis 64. Lebensmonat, also kurz vor der Einschulung."
+ },
+ {
+  "domain": "paediatrie_entwicklung_neonatologie",
+  "front": "Aus welchen Parametern besteht der Apgar-Score?",
+  "back": "Atmung, Puls (Herzfrequenz), Grundtonus, Aussehen (Hautfarbe) und Reflexe, je 0 bis 2 Punkte."
+ },
+ {
+  "domain": "paediatrie_entwicklung_neonatologie",
+  "front": "Wann wird der Apgar-Wert erhoben?",
+  "back": "Nach 1, 5 und 10 Minuten."
+ },
+ {
+  "domain": "paediatrie_entwicklung_neonatologie",
+  "front": "Wann wird das erweiterte Neugeborenenscreening abgenommen?",
+  "back": "In der 36. bis 72. Lebensstunde aus Fersenblut."
+ },
+ {
+  "domain": "paediatrie_entwicklung_neonatologie",
+  "front": "Wann soll das Hörscreening erfolgen?",
+  "back": "Möglichst bis zum 3. Lebenstag, vor der Entlassung aus der Geburtsklinik."
+ },
+ {
+  "domain": "paediatrie_entwicklung_neonatologie",
+  "front": "Welche Prophylaxe schützt vor der Vitamin-K-Mangelblutung?",
+  "back": "Dreimal 2 mg Vitamin K oral bei U1, U2 und U3."
+ },
+ {
+  "domain": "paediatrie_entwicklung_neonatologie",
+  "front": "Welche Dosis Vitamin D wird im ersten Lebensjahr empfohlen?",
+  "back": "Etwa 400 bis 500 I.E. Vitamin D3 täglich."
+ },
+ {
+  "domain": "paediatrie_entwicklung_neonatologie",
+  "front": "Wann ist ein Neugeborenenikterus pathologisch?",
+  "back": "Bei Beginn in den ersten 24 Stunden, bei sehr hohem Bilirubin oder bei Dauer über 14 Tage."
+ },
+ {
+  "domain": "paediatrie_entwicklung_neonatologie",
+  "front": "Welches Licht wirkt bei der Phototherapie?",
+  "back": "Blaues Licht um 450 bis 470 nm."
+ },
+ {
+  "domain": "paediatrie_entwicklung_neonatologie",
+  "front": "Wann sollte ein Kind einer HBsAg-positiven Mutter geimpft werden?",
+  "back": "Innerhalb von 12 Stunden aktiv und passiv mit Hepatitis-B-Immunglobulin."
+ },
+ {
+  "domain": "paediatrie_entwicklung_neonatologie",
+  "front": "Wann beginnt die Rotavirus-Impfung?",
+  "back": "Frühestens mit sechs Wochen."
+ },
+ {
+  "domain": "paediatrie_entwicklung_neonatologie",
+  "front": "Wie ist das Schema der Sechsfachimpfung beim reifen Säugling?",
+  "back": "2, 4 und 11 Monate (2+1); Frühgeborene erhalten zusätzlich eine Dosis im 3. Monat."
+ },
+ {
+  "domain": "paediatrie_entwicklung_neonatologie",
+  "front": "Wann wird gegen Masern, Mumps, Röteln und Varizellen geimpft?",
+  "back": "Erste Dosis mit 11 bis 14 Monaten, zweite mit 15 bis 23 Monaten."
+ },
+ {
+  "domain": "paediatrie_entwicklung_neonatologie",
+  "front": "Wie viele HPV-Dosen genügen bei Beginn mit 9 bis 14 Jahren?",
+  "back": "Zwei Dosen im Abstand von fünf Monaten."
+ },
+ {
+  "domain": "paediatrie_entwicklung_neonatologie",
+  "front": "Welcher Abstand gilt zwischen parenteralen Lebendimpfstoffen?",
+  "back": "Gleichzeitig oder im Abstand von vier Wochen."
+ },
+ {
+  "domain": "paediatrie_entwicklung_neonatologie",
+  "front": "Wie werden Frühgeborene geimpft?",
+  "back": "Nach dem chronologischen Alter, ohne Korrektur."
+ },
+ {
+  "domain": "paediatrie_entwicklung_neonatologie",
+  "front": "Wo wird bei Säuglingen intramuskulär geimpft?",
+  "back": "Am anterolateralen Oberschenkel (M. vastus lateralis)."
+ },
+ {
+  "domain": "paediatrie_entwicklung_neonatologie",
+  "front": "Was empfiehlt die STIKO gegen RSV bei Säuglingen?",
+  "back": "Nirsevimab als einmalige passive Immunisierung in der ersten RSV-Saison."
+ },
+ {
+  "domain": "paediatrie_entwicklung_neonatologie",
+  "front": "Wann wird in der Schwangerschaft gegen Pertussis geimpft?",
+  "back": "In jeder Schwangerschaft, bevorzugt zu Beginn des dritten Trimenons."
+ },
+ {
+  "domain": "paediatrie_entwicklung_neonatologie",
+  "front": "Wann beginnt die Beikost?",
+  "back": "Frühestens mit Beginn des 5., spätestens des 7. Lebensmonats."
+ },
+ {
+  "domain": "paediatrie_entwicklung_neonatologie",
+  "front": "Welche Faustformel schätzt das Gewicht eines Kindes von 1 bis 10 Jahren?",
+  "back": "(Alter in Jahren + 4) mal 2, in Kilogramm."
+ },
+ {
+  "domain": "paediatrie_entwicklung_neonatologie",
+  "front": "Wann liegt eine Pubertas praecox vor?",
+  "back": "Brustentwicklung vor 8 Jahren bei Mädchen, Hodenvolumen von 4 ml oder mehr vor 9 Jahren bei Jungen."
+ },
+ {
+  "domain": "paediatrie_notfaelle_infekte",
+  "front": "Wie lautet die APLS-Formel zur Gewichtsschätzung bei Kindern von 1 bis 10 Jahren?",
+  "back": "Gewicht in kg gleich (Alter in Jahren plus 4) mal 2."
+ },
+ {
+  "domain": "paediatrie_notfaelle_infekte",
+  "front": "Definition des einfachen Fieberkrampfs?",
+  "back": "Generalisiert, unter 15 Minuten, einmal in 24 Stunden, danach rasche Erholung."
+ },
+ {
+  "domain": "paediatrie_notfaelle_infekte",
+  "front": "Wie groß ist das Rezidivrisiko nach einem Fieberkrampf?",
+  "back": "Etwa ein Drittel."
+ },
+ {
+  "domain": "paediatrie_notfaelle_infekte",
+  "front": "Dosierung von Midazolam bukkal bei Kindern von 1 bis unter 5 Jahren?",
+  "back": "5 mg bukkal bei einem Anfall über fünf Minuten."
+ },
+ {
+  "domain": "paediatrie_notfaelle_infekte",
+  "front": "Häufigste Erreger der Neugeborenenmeningitis?",
+  "back": "B-Streptokokken, Escherichia coli und Listeria monocytogenes."
+ },
+ {
+  "domain": "paediatrie_notfaelle_infekte",
+  "front": "Erstmaßnahme bei Verdacht auf Meningokokkensepsis?",
+  "back": "Blutkultur, dann sofort Ceftriaxon intravenös, ohne Verzögerung durch Lumbalpunktion oder CT."
+ },
+ {
+  "domain": "paediatrie_notfaelle_infekte",
+  "front": "Chemoprophylaxe für Kontaktpersonen bei Meningokokken?",
+  "back": "Rifampicin über zwei Tage, alternativ Ciprofloxacin oder Ceftriaxon."
+ },
+ {
+  "domain": "paediatrie_notfaelle_infekte",
+  "front": "Typische Zeichen der Epiglottitis?",
+  "back": "Hohes Fieber, Speichelfluss, kloßige Sprache, Dreifußstellung und Stridor."
+ },
+ {
+  "domain": "paediatrie_notfaelle_infekte",
+  "front": "Vorgehen bei Verdacht auf Epiglottitis?",
+  "back": "Kind ruhig lassen, keine Racheninspektion mit Spatel, Atemweg mit Anästhesie und HNO sichern."
+ },
+ {
+  "domain": "paediatrie_notfaelle_infekte",
+  "front": "Behandlung des Krupp mit Stridor in Ruhe?",
+  "back": "Adrenalin inhalativ plus Glukokortikoid."
+ },
+ {
+  "domain": "paediatrie_notfaelle_infekte",
+  "front": "Dexamethason-Dosis beim Krupp?",
+  "back": "0,15 mg pro kg als Einzeldosis."
+ },
+ {
+  "domain": "paediatrie_notfaelle_infekte",
+  "front": "Therapie der RSV-Bronchiolitis?",
+  "back": "Supportiv: Sauerstoff bei Hypoxämie, Nase freihalten, Flüssigkeit, kleine Mahlzeiten."
+ },
+ {
+  "domain": "paediatrie_notfaelle_infekte",
+  "front": "RSV-Prophylaxe bei Säuglingen laut STIKO?",
+  "back": "Monoklonaler Antikörper (Nirsevimab) als Einmalgabe vor oder in der ersten RSV-Saison."
+ },
+ {
+  "domain": "paediatrie_notfaelle_infekte",
+  "front": "Therapie des Kawasaki-Syndroms?",
+  "back": "Immunglobulin 2 g pro kg als Einmalgabe plus Acetylsalicylsäure."
+ },
+ {
+  "domain": "paediatrie_notfaelle_infekte",
+  "front": "Wichtigste Komplikation beim Kawasaki-Syndrom?",
+  "back": "Koronararterienaneurysmen, daher Echokardiographie."
+ },
+ {
+  "domain": "paediatrie_notfaelle_infekte",
+  "front": "Leitzeichen der Invagination?",
+  "back": "Anfallsartiges Schreien, Erbrechen, Himbeergeleestuhl, Kokardenzeichen im Ultraschall."
+ },
+ {
+  "domain": "paediatrie_notfaelle_infekte",
+  "front": "Typische Laborkonstellation bei Pylorusstenose?",
+  "back": "Hypochlorämische, hypokaliämische metabolische Alkalose."
+ },
+ {
+  "domain": "paediatrie_notfaelle_infekte",
+  "front": "Orale Rehydratation bei leichter Dehydratation?",
+  "back": "Etwa 50 ml pro kg über drei bis vier Stunden."
+ },
+ {
+  "domain": "paediatrie_notfaelle_infekte",
+  "front": "Erster Flüssigkeitsbolus im Schock beim Kind?",
+  "back": "20 ml pro kg isotone kristalloide Lösung."
+ },
+ {
+  "domain": "paediatrie_notfaelle_infekte",
+  "front": "Einzeldosis von Paracetamol bei Kindern?",
+  "back": "10 bis 15 mg pro kg, Tageshöchstdosis 60 mg pro kg."
+ },
+ {
+  "domain": "paediatrie_notfaelle_infekte",
+  "front": "Einzel- und Tageshöchstdosis von Ibuprofen bei Kindern?",
+  "back": "10 mg pro kg pro Einzeldosis, höchstens 30 mg pro kg am Tag."
+ },
+ {
+  "domain": "paediatrie_notfaelle_infekte",
+  "front": "Erste Defibrillationsenergie beim Kind?",
+  "back": "4 J pro kg."
+ },
+ {
+  "domain": "paediatrie_notfaelle_infekte",
+  "front": "Adrenalindosis bei Reanimation von Kindern?",
+  "back": "10 µg pro kg intravenös, im Abstand von drei bis fünf Minuten."
+ },
+ {
+  "domain": "paediatrie_notfaelle_infekte",
+  "front": "Reanimationsablauf beim Kind nach ERC?",
+  "back": "Erst fünf Beatmungen, dann 15 Kompressionen zu 2 Beatmungen."
+ },
+ {
+  "domain": "paediatrie_notfaelle_infekte",
+  "front": "Fremdkörperaspiration bei Säugling im Vergleich zum älteren Kind?",
+  "back": "Säugling: Rückenschläge und Thoraxkompressionen. Älteres Kind: Rückenschläge und Oberbauchkompressionen."
+ },
+ {
+  "domain": "geriatrie_syndrome",
+  "front": "Barthel-Index: was misst er?",
+  "back": "Basisaktivitäten des täglichen Lebens (ADL), maximal 100 Punkte."
+ },
+ {
+  "domain": "geriatrie_syndrome",
+  "front": "Lawton-Skala: was misst sie?",
+  "back": "Instrumentelle Alltagsaktivitäten (IADL) wie Telefonieren, Einkaufen und Medikamentenverwaltung."
+ },
+ {
+  "domain": "geriatrie_syndrome",
+  "front": "Timed Up and Go: Normwert?",
+  "back": "Unter 10 Sekunden unauffällig, ab etwa 20 Sekunden abklärungsbedürftig mit erhöhtem Sturzrisiko."
+ },
+ {
+  "domain": "geriatrie_syndrome",
+  "front": "Tinetti-Test: Interpretation?",
+  "back": "Maximal 28 Punkte. Bis 18 hohes Sturzrisiko, 19 bis 23 mittleres, ab 24 geringes."
+ },
+ {
+  "domain": "geriatrie_syndrome",
+  "front": "MMSE: Einordnung der Punktzahl?",
+  "back": "Maximal 30 Punkte. Etwa 20 bis 26 leichte, 10 bis 19 mittelschwere, unter 10 schwere Störung. Es ist ein Screening."
+ },
+ {
+  "domain": "geriatrie_syndrome",
+  "front": "Wofür steht GDS-15 und ab wann ist der Test auffällig?",
+  "back": "Geriatrische Depressionsskala mit 15 Fragen. Ab 6 Punkten besteht Verdacht auf eine Depression."
+ },
+ {
+  "domain": "geriatrie_syndrome",
+  "front": "MNA-Kurzform: Bereiche?",
+  "back": "Maximal 14 Punkte. 12 bis 14 unauffällig, 8 bis 11 Risiko, 0 bis 7 Mangelernährung."
+ },
+ {
+  "domain": "geriatrie_syndrome",
+  "front": "Frailty-Kriterien nach Fried?",
+  "back": "Gewichtsverlust, Erschöpfung, geringe Aktivität, langsames Gehen, geringe Griffkraft. Drei oder mehr: frail, ein bis zwei: prä-frail."
+ },
+ {
+  "domain": "geriatrie_syndrome",
+  "front": "Delir: Leitsymptome?",
+  "back": "Akuter Beginn, schwankender Verlauf, Aufmerksamkeitsstörung und veränderte Bewusstseinslage oder desorganisiertes Denken."
+ },
+ {
+  "domain": "geriatrie_syndrome",
+  "front": "Delir oder Demenz: Verlaufsunterschied?",
+  "back": "Delir beginnt akut und schwankt, Demenz entwickelt sich schleichend bei lange erhaltener Wachheit."
+ },
+ {
+  "domain": "geriatrie_syndrome",
+  "front": "Erstmaßnahme beim Delir?",
+  "back": "Auslöser suchen und behandeln (Schmerz, Infekt, Harnverhalt, Obstipation, Medikamente), nichtmedikamentöse Maßnahmen. Haloperidol nur bei Gefährdung."
+ },
+ {
+  "domain": "geriatrie_syndrome",
+  "front": "Warum Benzodiazepine beim Delir meiden?",
+  "back": "Sie können Verwirrtheit und Sturzrisiko erhöhen. Ausnahmen sind Alkohol- und Benzodiazepinentzug."
+ },
+ {
+  "domain": "geriatrie_syndrome",
+  "front": "Normaldruckhydrozephalus: Trias?",
+  "back": "Gangstörung, Demenz und Harninkontinenz. Liquorablassversuch und gegebenenfalls Shunt."
+ },
+ {
+  "domain": "geriatrie_syndrome",
+  "front": "Lewy-Body-Demenz: wichtige Warnung?",
+  "back": "Klassische Neuroleptika können schwere Überempfindlichkeitsreaktionen auslösen und werden gemieden."
+ },
+ {
+  "domain": "geriatrie_syndrome",
+  "front": "Definition der orthostatischen Hypotonie?",
+  "back": "Systolischer Abfall um mindestens 20 mmHg oder diastolischer um mindestens 10 mmHg innerhalb von drei Minuten nach dem Aufstehen."
+ },
+ {
+  "domain": "geriatrie_syndrome",
+  "front": "Wirksame Sturzprävention?",
+  "back": "Kraft- und Gleichgewichtstraining, Medikationsüberprüfung, Wohnraumanpassung, Sehhilfen und Behandlung von Orthostase."
+ },
+ {
+  "domain": "geriatrie_syndrome",
+  "front": "Schenkelhalsfraktur im Alter: Operationszeitpunkt?",
+  "back": "Möglichst innerhalb von 24 Stunden, Begleiterkrankungen werden parallel optimiert."
+ },
+ {
+  "domain": "geriatrie_syndrome",
+  "front": "Belastungsinkontinenz: Basistherapie?",
+  "back": "Beckenbodentraining. Bei Dranginkontinenz zuerst Blasen- und Toilettentraining."
+ },
+ {
+  "domain": "geriatrie_syndrome",
+  "front": "Wann ist ein Restharn auffällig?",
+  "back": "Ein sonographischer Restharn von mehr als etwa 100 ml spricht für eine Entleerungsstörung und Überlaufblase."
+ },
+ {
+  "domain": "geriatrie_syndrome",
+  "front": "Dekubitus-Kategorien nach EPUAP?",
+  "back": "1: nicht wegdrückbare Rötung bei intakter Haut. 2: Teilverlust der Haut. 3: Verlust aller Hautschichten. 4: Zerstörung bis Muskel oder Knochen."
+ },
+ {
+  "domain": "geriatrie_syndrome",
+  "front": "Veraltete Dekubitusmaßnahmen, die man vermeidet?",
+  "back": "Massage geröteter Stellen, Ringkissen und Föhnen. Stattdessen Druckentlastung und Lagewechsel."
+ },
+ {
+  "domain": "geriatrie_syndrome",
+  "front": "Relevanter unbeabsichtigter Gewichtsverlust?",
+  "back": "Mehr als 5 Prozent in 3 Monaten oder mehr als 10 Prozent in 6 Monaten."
+ },
+ {
+  "domain": "geriatrie_syndrome",
+  "front": "Refeeding-Syndrom: Zeichen und Vorbeugung?",
+  "back": "Hypophosphatämie, Hypokaliämie, Hypomagnesiämie. Vorbeugung durch langsame Steigerung der Kalorien und Thiamin."
+ },
+ {
+  "domain": "geriatrie_syndrome",
+  "front": "Hyponatriämie unter Thiaziden oder SSRI: Therapie und Korrekturrate?",
+  "back": "Auslöser absetzen. Natrium langsam anheben, höchstens etwa 8 bis 10 mmol/l in 24 Stunden, sonst osmotische Demyelinisierung."
+ },
+ {
+  "domain": "geriatrie_syndrome",
+  "front": "Wer ordnet die rechtliche Betreuung an?",
+  "back": "Das Betreuungsgericht. Freiheitsentziehende Maßnahmen bei Betreuten brauchen ebenfalls die Genehmigung des Betreuungsgerichts."
+ },
+ {
+  "domain": "polypharmazie_priscus",
+  "front": "Polypharmazie, Definition",
+  "back": "Gleichzeitige Dauermedikation mit mindestens fünf Arzneimitteln."
+ },
+ {
+  "domain": "polypharmazie_priscus",
+  "front": "Anspruch auf Medikationsplan",
+  "back": "Ab drei gleichzeitig verordneten Arzneimitteln für gesetzlich Versicherte (§ 31a SGB V)."
+ },
+ {
+  "domain": "polypharmazie_priscus",
+  "front": "PRISCUS 2.0",
+  "back": "Deutsche Liste potenziell inadäquater Medikation für Menschen ab 65 Jahren, mit Alternativen. Keine Verbotsliste."
+ },
+ {
+  "domain": "polypharmazie_priscus",
+  "front": "FORTA-Klassen",
+  "back": "A unverzichtbar, B nützlich, C mit Vorsicht, D vermeiden, jeweils je Indikation."
+ },
+ {
+  "domain": "polypharmazie_priscus",
+  "front": "STOPP und START",
+  "back": "STOPP: potenziell ungeeignete Verordnungen. START: sinnvolle, aber fehlende Therapien (Unterversorgung)."
+ },
+ {
+  "domain": "polypharmazie_priscus",
+  "front": "Beers-Kriterien",
+  "back": "Liste der American Geriatrics Society mit potenziell ungeeigneten Arzneimitteln für ältere Menschen."
+ },
+ {
+  "domain": "polypharmazie_priscus",
+  "front": "ACB-Skala",
+  "back": "Anticholinergic Cognitive Burden: Summenwert ab 3 gilt als klinisch relevant."
+ },
+ {
+  "domain": "polypharmazie_priscus",
+  "front": "Typische anticholinerge Nebenwirkungen",
+  "back": "Mundtrockenheit, Obstipation, Harnverhalt, Verwirrtheit, Delir, Tachykardie."
+ },
+ {
+  "domain": "polypharmazie_priscus",
+  "front": "Diazepam im Alter",
+  "back": "Lange Halbwertszeit mit aktiven Metaboliten, Kumulation, Sturz- und Delirrisiko. Langsam ausschleichen."
+ },
+ {
+  "domain": "polypharmazie_priscus",
+  "front": "Z-Substanzen bei Älteren",
+  "back": "Potenziell ungeeignet wegen Sturz- und Frakturrisiko, wirken wie Benzodiazepine."
+ },
+ {
+  "domain": "polypharmazie_priscus",
+  "front": "Alternative zu Oxybutynin bei Demenz",
+  "back": "Trospium oder ein Beta-3-Agonist, weil sie kaum anticholinerg im Gehirn wirken."
+ },
+ {
+  "domain": "polypharmazie_priscus",
+  "front": "Triple Whammy",
+  "back": "NSAR, ACE-Hemmer oder Sartan und Diuretikum: Risiko für akutes Nierenversagen."
+ },
+ {
+  "domain": "polypharmazie_priscus",
+  "front": "Schmerztherapie bei eGFR unter 30",
+  "back": "NSAR meiden, Paracetamol in angepasster Dosis, lokale und nichtmedikamentöse Maßnahmen."
+ },
+ {
+  "domain": "polypharmazie_priscus",
+  "front": "Langzeit-PPI, mögliche Folgen",
+  "back": "Hypomagnesiämie, Frakturen, Vitamin-B12-Mangel, Clostridioides-difficile-Infektion."
+ },
+ {
+  "domain": "polypharmazie_priscus",
+  "front": "Glibenclamid im Alter",
+  "back": "Lange Hypoglykämien durch aktive Metaboliten und renale Elimination. Potenziell ungeeignet."
+ },
+ {
+  "domain": "polypharmazie_priscus",
+  "front": "Metformin und eGFR",
+  "back": "Kontraindiziert bei eGFR unter 30 ml/min."
+ },
+ {
+  "domain": "polypharmazie_priscus",
+  "front": "Digoxin im Alter",
+  "back": "Niedriger Zielspiegel (etwa 0,5 bis 0,9 ng/ml), Dosis nach Nierenfunktion."
+ },
+ {
+  "domain": "polypharmazie_priscus",
+  "front": "Hyponatriämie im Alter, häufige Auslöser",
+  "back": "Thiazide, SSRI, Carbamazepin. Korrektur langsam, um eine osmotische Demyelinisierung zu vermeiden."
+ },
+ {
+  "domain": "polypharmazie_priscus",
+  "front": "Verordnungskaskade",
+  "back": "Eine Nebenwirkung wird als neue Erkrankung gedeutet und mit einem weiteren Arzneimittel behandelt."
+ },
+ {
+  "domain": "polypharmazie_priscus",
+  "front": "Brown-Bag-Review",
+  "back": "Patient bringt alle Präparate mit. Prüfung von Indikation, Wirkung, Nebenwirkung, Dosis und Einnahmetreue."
+ },
+ {
+  "domain": "polypharmazie_priscus",
+  "front": "Deprescribing, Vorgehen",
+  "back": "Schrittweise, ein Mittel nach dem anderen, gemeinsame Entscheidung mit dem Patienten, Verlauf beobachten."
+ },
+ {
+  "domain": "polypharmazie_priscus",
+  "front": "Cockcroft-Gault, Formel",
+  "back": "(140 minus Alter) mal Gewicht geteilt durch (72 mal Kreatinin), bei Frauen mal 0,85."
+ },
+ {
+  "domain": "polypharmazie_priscus",
+  "front": "Warum kann Kreatinin im Alter täuschen?",
+  "back": "Geringe Muskelmasse senkt die Kreatininbildung, die GFR kann trotz normalem Wert deutlich vermindert sein."
+ },
+ {
+  "domain": "polypharmazie_priscus",
+  "front": "Fall-Risk-Increasing Drugs",
+  "back": "Sedativa, Antipsychotika, Antidepressiva, Antihypertensiva, Diuretika und Opioide."
+ },
+ {
+  "domain": "polypharmazie_priscus",
+  "front": "Retardtabletten bei Schluckstörung",
+  "back": "Nicht zerkleinern, wegen Dosisdumping. Auf zerkleinerbare Form oder Flüssigkeit umstellen."
+ },
+ {
+  "domain": "arzneimittelinteraktionen_dosierung",
+  "front": "Welche Enzymfamilie baut die meisten Arzneimittel ab?",
+  "back": "Die Cytochrom-P450-Enzyme der Leber, besonders CYP3A4, CYP2D6, CYP2C9 und CYP2C19."
+ },
+ {
+  "domain": "arzneimittelinteraktionen_dosierung",
+  "front": "Starke CYP3A4-Hemmer (Beispiele)?",
+  "back": "Clarithromycin, Itraconazol, Ketoconazol, Ritonavir und Grapefruitsaft. Sie erhöhen die Spiegel von Substraten wie Simvastatin."
+ },
+ {
+  "domain": "arzneimittelinteraktionen_dosierung",
+  "front": "Starke Enzyminduktoren (Beispiele)?",
+  "back": "Rifampicin, Carbamazepin, Phenytoin, Phenobarbital und Johanniskraut. Sie senken die Spiegel vieler Substrate."
+ },
+ {
+  "domain": "arzneimittelinteraktionen_dosierung",
+  "front": "Wirkprinzip und Zielbereich von Phenprocoumon?",
+  "back": "Hemmung der Vitamin-K-abhängigen Gerinnungsfaktoren; INR-Ziel bei Vorhofflimmern 2,0 bis 3,0."
+ },
+ {
+  "domain": "arzneimittelinteraktionen_dosierung",
+  "front": "Antidot bei Blutung unter Phenprocoumon?",
+  "back": "PPSB (Prothrombinkomplex) und Vitamin K intravenös."
+ },
+ {
+  "domain": "arzneimittelinteraktionen_dosierung",
+  "front": "Antidot bei Blutung unter Dabigatran?",
+  "back": "Idarucizumab, ein spezifischer Antikörper gegen Dabigatran."
+ },
+ {
+  "domain": "arzneimittelinteraktionen_dosierung",
+  "front": "Antidot bei Blutung unter Heparin?",
+  "back": "Protamin; es neutralisiert unfraktioniertes Heparin weitgehend, niedermolekulare Heparine nur teilweise."
+ },
+ {
+  "domain": "arzneimittelinteraktionen_dosierung",
+  "front": "Welches DOAK wird am stärksten renal eliminiert?",
+  "back": "Dabigatran mit etwa 80 Prozent; bei Clearance unter 30 ml/min kontraindiziert."
+ },
+ {
+  "domain": "arzneimittelinteraktionen_dosierung",
+  "front": "Kriterien der Apixaban-Dosisreduktion (2,5 mg zweimal täglich)?",
+  "back": "Zwei von drei: Alter ab 80 Jahren, Gewicht bis 60 kg, Serumkreatinin ab 1,5 mg/dl."
+ },
+ {
+  "domain": "arzneimittelinteraktionen_dosierung",
+  "front": "Wie wird Rivaroxaban 15 oder 20 mg eingenommen?",
+  "back": "Zusammen mit einer Mahlzeit, da sonst die Aufnahme sinkt."
+ },
+ {
+  "domain": "arzneimittelinteraktionen_dosierung",
+  "front": "Therapeutischer Bereich von Digoxin bei Herzinsuffizienz?",
+  "back": "Etwa 0,5 bis 0,9 ng/ml; höhere Werte erhöhen die Toxizität ohne zusätzlichen Nutzen."
+ },
+ {
+  "domain": "arzneimittelinteraktionen_dosierung",
+  "front": "Risikofaktoren der Digitalisintoxikation?",
+  "back": "Hypokaliämie, Niereninsuffizienz, hohes Alter und Kombination mit Amiodaron, Verapamil oder Clarithromycin."
+ },
+ {
+  "domain": "arzneimittelinteraktionen_dosierung",
+  "front": "Zeichen einer Digitalisintoxikation?",
+  "back": "Übelkeit, Sehstörungen mit Gelb-Grün-Sehen, Bradykardie, AV-Block und Extrasystolen."
+ },
+ {
+  "domain": "arzneimittelinteraktionen_dosierung",
+  "front": "Methotrexat bei Rheuma: Dosierintervall und Begleitmedikation?",
+  "back": "Einmal pro Woche; Folsäure am Folgetag, nicht am Einnahmetag."
+ },
+ {
+  "domain": "arzneimittelinteraktionen_dosierung",
+  "front": "Gefährlichste Interaktion von Methotrexat im Alltag?",
+  "back": "Trimethoprim oder Cotrimoxazol: additive Folsäurehemmung mit Panzytopenie."
+ },
+ {
+  "domain": "arzneimittelinteraktionen_dosierung",
+  "front": "Formel nach Cockcroft-Gault (Männer)?",
+  "back": "(140 minus Alter) mal Gewicht in kg, geteilt durch (72 mal Serumkreatinin in mg/dl); bei Frauen mal 0,85."
+ },
+ {
+  "domain": "arzneimittelinteraktionen_dosierung",
+  "front": "Metformin und Niere?",
+  "back": "Kontraindiziert bei eGFR unter 30; bei 30 bis 45 Dosis reduzieren, kein Neubeginn."
+ },
+ {
+  "domain": "arzneimittelinteraktionen_dosierung",
+  "front": "Hyperkaliämie mit EKG-Veränderung: erster Schritt?",
+  "back": "Calciumgluconat intravenös zur Membranstabilisierung, danach Insulin mit Glukose und Salbutamol."
+ },
+ {
+  "domain": "arzneimittelinteraktionen_dosierung",
+  "front": "Was versteht man unter Triple Whammy?",
+  "back": "ACE-Hemmer oder Sartan, Diuretikum und NSAR zusammen: hohes Risiko für akutes Nierenversagen."
+ },
+ {
+  "domain": "arzneimittelinteraktionen_dosierung",
+  "front": "Mindestabstand zwischen ACE-Hemmer und Sacubitril/Valsartan?",
+  "back": "36 Stunden, wegen Angioödemgefahr."
+ },
+ {
+  "domain": "arzneimittelinteraktionen_dosierung",
+  "front": "Welche Faktoren erhöhen das Torsade-Risiko?",
+  "back": "Hypokaliämie, Hypomagnesiämie, Bradykardie, weibliches Geschlecht und mehrere QT-verlängernde Medikamente."
+ },
+ {
+  "domain": "arzneimittelinteraktionen_dosierung",
+  "front": "Torsade de pointes: Akuttherapie?",
+  "back": "Magnesiumsulfat 2 g intravenös, QT-verlängernde Substanzen absetzen, Kalium ausgleichen."
+ },
+ {
+  "domain": "arzneimittelinteraktionen_dosierung",
+  "front": "Beispiele QT-verlängernder Medikamente?",
+  "back": "Haloperidol, Citalopram, Moxifloxacin, Clarithromycin, Ondansetron, Methadon und Amiodaron."
+ },
+ {
+  "domain": "arzneimittelinteraktionen_dosierung",
+  "front": "Klassische Auslöser eines Serotoninsyndroms?",
+  "back": "SSRI mit Tramadol, Linezolid, Triptanen oder MAO-Hemmern; Zeichen sind Klonus, Fieber, Tremor."
+ },
+ {
+  "domain": "arzneimittelinteraktionen_dosierung",
+  "front": "Warum wirkt Codein bei Paroxetin schwächer?",
+  "back": "CYP2D6 wird gehemmt, daher entsteht weniger aktives Morphin."
+ },
+ {
+  "domain": "arzneimittelinteraktionen_dosierung",
+  "front": "Warum sollte Clopidogrel nicht mit Omeprazol kombiniert werden?",
+  "back": "Omeprazol hemmt CYP2C19, das für die Aktivierung nötig ist; Pantoprazol ist eine Alternative."
+ },
+ {
+  "domain": "arzneimittelinteraktionen_dosierung",
+  "front": "Was tun bei Simvastatin und Amlodipin?",
+  "back": "Simvastatin höchstens 20 mg täglich; alternativ Pravastatin oder Rosuvastatin."
+ },
+ {
+  "domain": "arzneimittelinteraktionen_dosierung",
+  "front": "Allopurinol mit Azathioprin?",
+  "back": "Azathioprin auf etwa 25 bis 33 Prozent reduzieren, wegen Hemmung der Xanthinoxidase."
+ },
+ {
+  "domain": "arzneimittelinteraktionen_dosierung",
+  "front": "Interaktion von Thiaziden mit Lithium?",
+  "back": "Die renale Lithiumausscheidung sinkt, der Spiegel steigt; Intoxikationsgefahr."
+ },
+ {
+  "domain": "arzneimittelinteraktionen_dosierung",
+  "front": "Heparin-induzierte Thrombozytopenie Typ II: Zeitpunkt und Maßnahme?",
+  "back": "Abfall der Thrombozyten um über 50 Prozent an Tag 5 bis 14; Heparin stoppen, Argatroban oder Danaparoid geben."
+ },
+ {
+  "domain": "arzneimittelinteraktionen_dosierung",
+  "front": "Umrechnung Prozent in mg/ml?",
+  "back": "Ein Prozent entspricht 10 mg pro ml; 2 Prozent Lidocain sind 20 mg/ml."
+ },
+ {
+  "domain": "arzneimittelinteraktionen_dosierung",
+  "front": "Adrenalin 1:1.000 und 1:10.000?",
+  "back": "1:1.000 entspricht 1 mg/ml, 1:10.000 entspricht 0,1 mg/ml."
+ },
+ {
+  "domain": "arzneimittelinteraktionen_dosierung",
+  "front": "Tropfenzahl pro Minute berechnen?",
+  "back": "Volumen in ml pro Stunde mal Tropfen pro ml, geteilt durch 60; bei 20 Tropfen pro ml und 125 ml/h etwa 42 pro Minute."
+ },
+ {
+  "domain": "arzneimittelinteraktionen_dosierung",
+  "front": "Äquivalenzdosen Glukokortikoide?",
+  "back": "5 mg Prednisolon entsprechen etwa 20 mg Hydrocortison und etwa 0,75 mg Dexamethason."
+ },
+ {
+  "domain": "arzneimittelinteraktionen_dosierung",
+  "front": "Maximale Tagesdosis Paracetamol beim Erwachsenen?",
+  "back": "4 g, bei Risikofaktoren wie Leberschaden oder Mangelernährung weniger."
+ },
+ {
+  "domain": "anaesthesie_analgesie",
+  "front": "ASA I bis VI in Kürze?",
+  "back": "I gesund, II leichte Systemerkrankung, III schwere Systemerkrankung, IV ständige Lebensbedrohung, V moribund, VI hirntoter Organspender; E bei Notfall."
+ },
+ {
+  "domain": "anaesthesie_analgesie",
+  "front": "Nüchternzeiten vor elektiver Narkose beim Erwachsenen?",
+  "back": "Feste Nahrung 6 Stunden, klare Flüssigkeiten bis 2 Stunden."
+ },
+ {
+  "domain": "anaesthesie_analgesie",
+  "front": "Nüchternheit bei Säuglingen?",
+  "back": "Muttermilch 4 Stunden, Säuglingsnahrung 6 Stunden, klare Flüssigkeiten bis 1 bis 2 Stunden."
+ },
+ {
+  "domain": "anaesthesie_analgesie",
+  "front": "Normaler endexspiratorischer CO2-Wert?",
+  "back": "35 bis 45 mmHg; fehlende Kurve nach Intubation spricht für Fehllage."
+ },
+ {
+  "domain": "anaesthesie_analgesie",
+  "front": "Frühzeichen der malignen Hyperthermie?",
+  "back": "Steigendes etCO2, Tachykardie, Masseterspasmus und später Temperaturanstieg."
+ },
+ {
+  "domain": "anaesthesie_analgesie",
+  "front": "Therapie der malignen Hyperthermie?",
+  "back": "Trigger absetzen, mit 100 Prozent Sauerstoff hyperventilieren, Dantrolen 2,5 mg/kg intravenös, kühlen."
+ },
+ {
+  "domain": "anaesthesie_analgesie",
+  "front": "Auslöser der malignen Hyperthermie?",
+  "back": "Volatile Anästhetika und Succinylcholin bei genetischer Veranlagung."
+ },
+ {
+  "domain": "anaesthesie_analgesie",
+  "front": "Frühzeichen einer LAST?",
+  "back": "Periorale Taubheit, Metallgeschmack, Tinnitus und Zittern; später Krampf und Herzrhythmusstörung."
+ },
+ {
+  "domain": "anaesthesie_analgesie",
+  "front": "Therapie der LAST?",
+  "back": "Zufuhr stoppen, Atemweg sichern, Krampf behandeln, Lipidemulsion 20 Prozent etwa 1,5 ml/kg als Bolus."
+ },
+ {
+  "domain": "anaesthesie_analgesie",
+  "front": "Maximaldosis Lidocain ohne Adrenalin?",
+  "back": "Etwa 4,5 mg/kg; mit Adrenalin etwa 7 mg/kg."
+ },
+ {
+  "domain": "anaesthesie_analgesie",
+  "front": "Das stärkste kardiotoxische Lokalanästhetikum?",
+  "back": "Bupivacain."
+ },
+ {
+  "domain": "anaesthesie_analgesie",
+  "front": "Postpunktionelles Kopfschmerzsyndrom?",
+  "back": "Lageabhängiger Kopfschmerz nach Duraperforation, besser im Liegen; Therapie Flüssigkeit, Koffein, epiduraler Blutpatch."
+ },
+ {
+  "domain": "anaesthesie_analgesie",
+  "front": "Abstand zwischen Clopidogrel und Spinalanästhesie?",
+  "back": "Etwa 5 bis 7 Tage Pause."
+ },
+ {
+  "domain": "anaesthesie_analgesie",
+  "front": "Abstand zwischen prophylaktischem NMH und Punktion?",
+  "back": "Etwa 12 Stunden; bei therapeutischer Dosis etwa 24 Stunden."
+ },
+ {
+  "domain": "anaesthesie_analgesie",
+  "front": "WHO-Stufenschema?",
+  "back": "Stufe I Nichtopioide, Stufe II schwache Opioide, Stufe III starke Opioide, jeweils mit Koanalgetika."
+ },
+ {
+  "domain": "anaesthesie_analgesie",
+  "front": "Umrechnung Morphin oral zu Morphin parenteral?",
+  "back": "Etwa 3 zu 1; ein Drittel der oralen Dosis parenteral."
+ },
+ {
+  "domain": "anaesthesie_analgesie",
+  "front": "Umrechnung Morphin oral zu Oxycodon oral?",
+  "back": "Etwa 2 zu 1; Oxycodon ist etwa doppelt so potent."
+ },
+ {
+  "domain": "anaesthesie_analgesie",
+  "front": "Fentanylpflaster 25 µg/h entspricht?",
+  "back": "Etwa 60 mg orales Morphin pro Tag."
+ },
+ {
+  "domain": "anaesthesie_analgesie",
+  "front": "Dosis bei Durchbruchschmerz?",
+  "back": "Etwa ein Sechstel der Tagesdosis als schnell wirksame Einzeldosis."
+ },
+ {
+  "domain": "anaesthesie_analgesie",
+  "front": "Welche Begleitmedikation bei Opioidbeginn?",
+  "back": "Laxantien, da gegen Obstipation keine Toleranz entsteht."
+ },
+ {
+  "domain": "anaesthesie_analgesie",
+  "front": "Faktoren des Apfel-Scores?",
+  "back": "Weibliches Geschlecht, Nichtraucher, PONV oder Reisekrankheit in der Vorgeschichte, postoperative Opioide."
+ },
+ {
+  "domain": "anaesthesie_analgesie",
+  "front": "Hinweise für schwierige Intubation?",
+  "back": "Mallampati III bis IV, thyreomentaler Abstand unter 6 cm, Mundöffnung unter 3 cm, eingeschränkte Reklination."
+ },
+ {
+  "domain": "anaesthesie_analgesie",
+  "front": "Letzte Rettung bei CICO?",
+  "back": "Notfall-Koniotomie mit Skalpell."
+ },
+ {
+  "domain": "anaesthesie_analgesie",
+  "front": "Succinylcholin: wichtige Kontraindikationen?",
+  "back": "Maligne Hyperthermie, Hyperkaliämie, ältere Verbrennungen, Querschnitt und Muskeldystrophie."
+ },
+ {
+  "domain": "anaesthesie_analgesie",
+  "front": "Sugammadex wirkt gegen?",
+  "back": "Rocuronium und Vecuronium durch Einkapselung des Relaxans."
+ }
+]
